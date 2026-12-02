@@ -1,6 +1,13 @@
 {
   "items": [
     {
+      "ts": "2026-12-02T23:40:54.000Z",
+      "outlet": "FITSNews",
+      "headline": "Murdaugh ‘Egg Juror’ Conspiracy: Brazen Conflicts, Unanswered Questions",
+      "url": "https://www.fitsnews.com/2026/12/02/murdaugh-egg-juror-conspiracy-brazen-conflicts-unanswered-questions/",
+      "flag": null
+    },
+    {
       "ts": "2026-12-01T03:02:53.000Z",
       "outlet": "FITSNews",
       "headline": "Murdaugh ‘Egg Juror’ Files: Interviews Released, Origin Emails Missing",
@@ -692,17 +699,9 @@
       "headline": "Murdaugh defense responds to state's opposition to motion to dismiss indictments",
       "url": "https://www.msn.com/en-us/news/other/murdaugh-defense-responds-to-states-opposition-to-motion-to-dismiss-indictments/ar-AA2habr3",
       "flag": "verdict-watch"
-    },
-    {
-      "ts": "2026-11-10T09:00:00.000Z",
-      "outlet": "FITSNews",
-      "headline": "Murdaugh Attorneys Challenge Indictments as Becky Hill Disputes Tainted Trial’s Cost",
-      "url": "https://www.fitsnews.com/2026/11/10/murdaugh-indictments-becky-hill/",
-      "flag": "verdict-watch"
     }
   ],
   "seen": [
-    "1hgvleg",
     "1vr7gmu",
     "1meblpv",
     "gcvmmm",
@@ -1301,6 +1300,7 @@
     "1orwt7f",
     "103jsd9",
     "k2lq27",
-    "1sb0ya4"
+    "1sb0ya4",
+    "1twqq5f"
   ]
 }

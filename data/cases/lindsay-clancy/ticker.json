@@ -1,6 +1,13 @@
 {
   "items": [
     {
+      "ts": "2026-12-02T16:44:20.000Z",
+      "outlet": "Boston 25 News",
+      "headline": "SJC sets date to hear Lindsay Clancy’s request to dismiss charges",
+      "url": "https://www.boston25news.com/news/local/sjc-sets-date-hear-lindsay-clancys-request-dismiss-charges/RDP2A2R32ZFQ3KBOGUJKKJ3MJA/",
+      "flag": null
+    },
+    {
       "ts": "2026-11-25T18:02:07.000Z",
       "outlet": "Boston 25 News",
       "headline": "SJC denies prosecutors’ request to delay Lindsay Clancy’s retrial",
@@ -692,13 +699,6 @@
       "headline": "Live updates: Lindsay Clancy returns to court as defense moves to dismiss case after mistrial",
       "url": "https://www.boston25news.com/news/local/live-updates-lindsay-clancy-returns-court-defense-moves-dismiss-case-after-mistrial/VCLRYDW5BNFFJIUB7DCMK4O2AE/",
       "flag": "verdict-watch"
-    },
-    {
-      "ts": "2026-09-29T12:35:11.000Z",
-      "outlet": "Boston.com",
-      "headline": "Livestream: Lindsay Clancy returns to court for hearing on defense motions, potential next steps",
-      "url": "https://www.boston.com/news/crime/2026/09/29/lindsay-clancy-hearing-livestream-september-29/",
-      "flag": null
     }
   ],
   "seen": [
@@ -1117,6 +1117,7 @@
     "1ob2bn",
     "14u7dsx",
     "coa2lt",
-    "i46mug"
+    "i46mug",
+    "1ac0nzx"
   ]
 }

@@ -15,6 +15,13 @@
       "flag": null
     },
     {
+      "ts": "2026-12-04T14:31:14.000Z",
+      "outlet": "via MSN",
+      "headline": "Judge again denies Murdaugh’s request to dismiss indictments ahead of April retrial",
+      "url": "https://www.msn.com/en-us/news/other/judge-again-denies-murdaugh-s-request-to-dismiss-indictments-ahead-of-april-retrial/ar-AA2iTccN",
+      "flag": "verdict-watch"
+    },
+    {
       "ts": "2026-12-02T23:40:54.000Z",
       "outlet": "FITSNews",
       "headline": "Murdaugh ‘Egg Juror’ Conspiracy: Brazen Conflicts, Unanswered Questions",
@@ -692,17 +699,9 @@
       "headline": "Alex Murdaugh Wants Murder Indictments Dismissed, Saying Agent Lied to Grand Jury",
       "url": "https://www.usnews.com/news/us/articles/2026-11-13/alex-murdaugh-wants-murder-indictments-dismissed-saying-agent-lied-to-grand-jury",
       "flag": "verdict-watch"
-    },
-    {
-      "ts": "2026-11-12T15:38:00.000Z",
-      "outlet": "WLTX News19",
-      "headline": "How to watch Alex Murdaugh's Nov. 13 pretrial hearing",
-      "url": "https://www.wltx.com/article/news/special-reports/alex-murdaugh/how-to-watch-alex-murdaughs-latest-hearing/101-3d2e1f32-518b-4521-b311-f3046ad1d95c",
-      "flag": null
     }
   ],
   "seen": [
-    "16lejy6",
     "h368r5",
     "39mzhv",
     "1upkjxm",
@@ -1301,6 +1300,7 @@
     "anorku",
     "1cvyjy8",
     "1hnvxxv",
-    "1dtr03r"
+    "1dtr03r",
+    "1gfgaxl"
   ]
 }

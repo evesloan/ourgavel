@@ -169,10 +169,10 @@
       "flag": "verdict-watch"
     },
     {
-      "ts": "2026-11-20T14:45:01.000Z",
-      "outlet": "via MSN",
+      "ts": "2026-11-20T14:45:00.000Z",
+      "outlet": "The Greenville News",
       "headline": "Judge rejects Alex Murdaugh's bid to dismiss murder charges",
-      "url": "https://www.msn.com/en-us/news/other/judge-rejects-alex-murdaughs-bid-to-dismiss-murder-charges/ar-AA2hT0hv",
+      "url": "https://www.greenvilleonline.com/story/news/crime/2026/11/20/alex-murdaugh-retrial-judge-refuses-to-dismiss-murder-charges/92846092007/",
       "flag": "verdict-watch"
     },
     {
@@ -271,6 +271,13 @@
       "outlet": "ABC7 Los Angeles",
       "headline": "Judge denies Alex Murdaugh's bid to dismiss murder charges",
       "url": "https://abc7.com/story/judge-denies-alex-murdaughs-bid-dismiss-murder-charges/20060596/",
+      "flag": "verdict-watch"
+    },
+    {
+      "ts": "2026-11-19T18:36:00.000Z",
+      "outlet": "abcnews.com",
+      "headline": "Judge denies Alex Murdaugh's bid to dismiss murder charges",
+      "url": "https://abcnews.com/US/judge-denies-alex-murdaughs-bid-dismiss-murder-charges/story?id=138184686",
       "flag": "verdict-watch"
     },
     {
@@ -692,18 +699,9 @@
       "headline": "How to watch Alex Murdaugh's Nov. 13 pretrial hearing",
       "url": "https://www.wltx.com/article/news/special-reports/alex-murdaugh/how-to-watch-alex-murdaughs-latest-hearing/101-3d2e1f32-518b-4521-b311-f3046ad1d95c",
       "flag": null
-    },
-    {
-      "ts": "2026-11-12T13:25:00.000Z",
-      "outlet": "wach.com",
-      "headline": "Alex Murdaugh scheduled for pretrial hearing in Lexington County",
-      "url": "https://wach.com/news/local/alex-murdaugh-scheduled-for-pretrial-hearing-in-lexington-county-courtroom",
-      "flag": null
     }
   ],
   "seen": [
-    "1wits6d",
-    "1bus4yl",
     "16lejy6",
     "h368r5",
     "39mzhv",
@@ -1301,6 +1299,8 @@
     "szgkzu",
     "13b3plu",
     "anorku",
-    "1cvyjy8"
+    "1cvyjy8",
+    "1hnvxxv",
+    "1dtr03r"
   ]
 }

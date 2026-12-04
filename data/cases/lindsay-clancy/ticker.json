@@ -1,6 +1,13 @@
 {
   "items": [
     {
+      "ts": "2026-12-04T16:26:42.000Z",
+      "outlet": "Court TV",
+      "headline": "Lindsay Clancy appeal claims jury deliberations were ‘hijacked’ by holdout juror",
+      "url": "https://www.courttv.com/news/lindsay-clancy-appeal-claims-jury-deliberations-were-hijacked-by-holdout-juror/",
+      "flag": "verdict-watch"
+    },
+    {
       "ts": "2026-12-04T15:21:03.000Z",
       "outlet": "Boston 25 News",
       "headline": "Lindsay Clancy’s lawyers claim holdout juror ‘hijacked’ deliberations in Mass. SJC appeal",
@@ -692,13 +699,6 @@
       "headline": "Judge weighs dismissing charges against Lindsay Clancy after attorney blasts ‘total and complete lack of evidence’",
       "url": "https://www.courttv.com/news/judge-weighs-dismissing-charges-against-lindsay-clancy-after-attorney-blasts-total-and-complete-lack-of-evidence/",
       "flag": null
-    },
-    {
-      "ts": "2026-09-29T17:54:08.000Z",
-      "outlet": "Boston 25 News",
-      "headline": "Lindsay Clancy holdout juror speaks out: ‘Put the focus on the three angels’",
-      "url": "https://www.boston25news.com/news/local/lindsay-clancy-holdout-juror-speaks-out-put-focus-three-angels/WSKVDZKHPFCH5GHFUP3BDWWLJM/",
-      "flag": null
     }
   ],
   "seen": [
@@ -1122,6 +1122,7 @@
     "113vxyv",
     "qx90hc",
     "jqxjia",
-    "voz72i"
+    "voz72i",
+    "1tkypcq"
   ]
 }

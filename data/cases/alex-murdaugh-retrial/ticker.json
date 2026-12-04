@@ -1,6 +1,20 @@
 {
   "items": [
     {
+      "ts": "2026-12-04T16:15:55.000Z",
+      "outlet": "WLTX News19",
+      "headline": "Buster Murdaugh resolves defamation claims against Gannett, editor; Netflix lawsuit continues",
+      "url": "https://www.wltx.com/article/news/crime/true-crime/buster-murdaugh-resolves-defamation-claims-against-gannett-editor-netflix-lawsuit-continues/101-148347a9-d379-40e1-adde-6e5006ab8a0c",
+      "flag": null
+    },
+    {
+      "ts": "2026-12-04T15:56:37.000Z",
+      "outlet": "FITSNews",
+      "headline": "Murdaugh Prosecutor Eyes Post as S.C. Prisons Czar",
+      "url": "https://www.fitsnews.com/2026/12/04/murdaugh-prosecutor-eyes-post-as-s-c-prisons-czar/",
+      "flag": null
+    },
+    {
       "ts": "2026-12-02T23:40:54.000Z",
       "outlet": "FITSNews",
       "headline": "Murdaugh ‘Egg Juror’ Conspiracy: Brazen Conflicts, Unanswered Questions",
@@ -685,25 +699,9 @@
       "headline": "Alex Murdaugh scheduled for pretrial hearing in Lexington County",
       "url": "https://wach.com/news/local/alex-murdaugh-scheduled-for-pretrial-hearing-in-lexington-county-courtroom",
       "flag": null
-    },
-    {
-      "ts": "2026-11-11T21:00:00.000Z",
-      "outlet": "The Post and Courier",
-      "headline": "Crime scene confusion still rampant as Murdaugh asks judge to toss murder charges",
-      "url": "https://www.postandcourier.com/murdaugh-updates/crime-scene-confusion-alex-murdaugh-murders/article_3c906485-d5d3-494b-8a9f-f6007ade385a.html",
-      "flag": null
-    },
-    {
-      "ts": "2026-11-10T09:52:52.000Z",
-      "outlet": "via MSN",
-      "headline": "Murdaugh defense responds to state's opposition to motion to dismiss indictments",
-      "url": "https://www.msn.com/en-us/news/other/murdaugh-defense-responds-to-states-opposition-to-motion-to-dismiss-indictments/ar-AA2habr3",
-      "flag": "verdict-watch"
     }
   ],
   "seen": [
-    "gcvmmm",
-    "1pjiyfb",
     "1wits6d",
     "1bus4yl",
     "16lejy6",
@@ -1301,6 +1299,8 @@
     "1sb0ya4",
     "1twqq5f",
     "szgkzu",
-    "13b3plu"
+    "13b3plu",
+    "anorku",
+    "1cvyjy8"
   ]
 }

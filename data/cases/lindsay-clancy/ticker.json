@@ -1,6 +1,13 @@
 {
   "items": [
     {
+      "ts": "2026-12-03T22:58:37.000Z",
+      "outlet": "NBC10 Boston",
+      "headline": "Lindsay Clancy's team submits its argument in high court appeal to dismiss case",
+      "url": "https://www.nbcboston.com/news/local/lindsay-clancy-defense-sjc-argument/4059021/",
+      "flag": null
+    },
+    {
       "ts": "2026-12-02T16:44:20.000Z",
       "outlet": "Boston 25 News",
       "headline": "SJC sets date to hear Lindsay Clancy’s request to dismiss charges",
@@ -692,13 +699,6 @@
       "headline": "Lindsay Clancy’s lawyer now questions whether she killed her 3 children",
       "url": "https://www.boston25news.com/news/local/lindsay-clancys-lawyer-now-questions-whether-she-killed-her-3-children/PJ5AZFCH2NC5ZOIRLGQFFA52WU/",
       "flag": null
-    },
-    {
-      "ts": "2026-09-29T12:50:48.000Z",
-      "outlet": "Boston 25 News",
-      "headline": "Live updates: Lindsay Clancy returns to court as defense moves to dismiss case after mistrial",
-      "url": "https://www.boston25news.com/news/local/live-updates-lindsay-clancy-returns-court-defense-moves-dismiss-case-after-mistrial/VCLRYDW5BNFFJIUB7DCMK4O2AE/",
-      "flag": "verdict-watch"
     }
   ],
   "seen": [
@@ -1118,6 +1118,7 @@
     "14u7dsx",
     "coa2lt",
     "i46mug",
-    "1ac0nzx"
+    "1ac0nzx",
+    "113vxyv"
   ]
 }

@@ -1,6 +1,13 @@
 {
   "items": [
     {
+      "ts": "2026-12-04T15:21:03.000Z",
+      "outlet": "Boston 25 News",
+      "headline": "Lindsay Clancy’s lawyers claim holdout juror ‘hijacked’ deliberations in Mass. SJC appeal",
+      "url": "https://www.boston25news.com/news/local/lindsay-clancys-lawyers-claim-holdout-juror-hijacked-deliberations-mass-sjc-appeal/SYBHL53OOJGBLGOYB7IT2UBM5E/",
+      "flag": "verdict-watch"
+    },
+    {
       "ts": "2026-12-04T15:05:35.000Z",
       "outlet": "Boston 25 News",
       "headline": "Lindsay Clancy’s lawyers claim holdout juror ‘hijacked’ deliberations in new SJC appeal",
@@ -692,13 +699,6 @@
       "headline": "Lindsay Clancy holdout juror speaks out: ‘Put the focus on the three angels’",
       "url": "https://www.boston25news.com/news/local/lindsay-clancy-holdout-juror-speaks-out-put-focus-three-angels/WSKVDZKHPFCH5GHFUP3BDWWLJM/",
       "flag": null
-    },
-    {
-      "ts": "2026-09-29T16:42:00.000Z",
-      "outlet": "WCVB",
-      "headline": "Will Lindsay Clancy face retrial? DA says he's still 'working on' decision",
-      "url": "https://www.wcvb.com/article/lindsay-clancy-tim-cruz-retrial-decision-question-sept-29/73943192",
-      "flag": null
     }
   ],
   "seen": [
@@ -1121,6 +1121,7 @@
     "1ac0nzx",
     "113vxyv",
     "qx90hc",
-    "jqxjia"
+    "jqxjia",
+    "voz72i"
   ]
 }

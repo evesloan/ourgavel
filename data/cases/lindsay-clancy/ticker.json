@@ -1,6 +1,13 @@
 {
   "items": [
     {
+      "ts": "2026-12-04T10:20:00.000Z",
+      "outlet": "WCVB",
+      "headline": "Lindsay Clancy's SJC appeal: Lawyers claim holdout juror 'hijacked' deliberations",
+      "url": "https://www.wcvb.com/article/clancy-sjc-appeal-holdout-juror-arguments-dec-4-2026/74609615",
+      "flag": "verdict-watch"
+    },
+    {
       "ts": "2026-12-03T22:58:37.000Z",
       "outlet": "NBC10 Boston",
       "headline": "Lindsay Clancy's team submits its argument in high court appeal to dismiss case",
@@ -692,13 +699,6 @@
       "headline": "What just happened? Retired judge explains Lindsay Clancy hearing",
       "url": "https://www.wcvb.com/article/lindsay-clancy-judge-barretto-hearing-explained-sept-29/73942259",
       "flag": null
-    },
-    {
-      "ts": "2026-09-29T15:19:10.000Z",
-      "outlet": "Boston 25 News",
-      "headline": "Lindsay Clancy’s lawyer now questions whether she killed her 3 children",
-      "url": "https://www.boston25news.com/news/local/lindsay-clancys-lawyer-now-questions-whether-she-killed-her-3-children/PJ5AZFCH2NC5ZOIRLGQFFA52WU/",
-      "flag": null
     }
   ],
   "seen": [
@@ -1119,6 +1119,7 @@
     "coa2lt",
     "i46mug",
     "1ac0nzx",
-    "113vxyv"
+    "113vxyv",
+    "qx90hc"
   ]
 }

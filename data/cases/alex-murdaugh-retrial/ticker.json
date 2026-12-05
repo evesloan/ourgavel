@@ -22,10 +22,31 @@
       "flag": null
     },
     {
+      "ts": "2026-12-04T15:39:03.000Z",
+      "outlet": "via MSN",
+      "headline": "Judge denies Murdaugh's bid to reconsider dismissal of indictments",
+      "url": "https://www.msn.com/en-us/news/other/judge-denies-murdaugh-s-bid-to-reconsider-dismissal-of-indictments/ar-AA2iTEio",
+      "flag": "verdict-watch"
+    },
+    {
+      "ts": "2026-12-04T14:31:14.000Z",
+      "outlet": "via MSN",
+      "headline": "Judge again denies Murdaugh’s request to dismiss indictments ahead of April retrial",
+      "url": "https://www.msn.com/en-us/news/other/judge-again-denies-murdaugh-s-request-to-dismiss-indictments-ahead-of-april-retrial/ar-AA2iThmk",
+      "flag": "verdict-watch"
+    },
+    {
       "ts": "2026-12-04T14:31:14.000Z",
       "outlet": "via MSN",
       "headline": "Judge again denies Murdaugh’s request to dismiss indictments ahead of April retrial",
       "url": "https://www.msn.com/en-us/news/other/judge-again-denies-murdaugh-s-request-to-dismiss-indictments-ahead-of-april-retrial/ar-AA2iTccN",
+      "flag": "verdict-watch"
+    },
+    {
+      "ts": "2026-12-04T14:20:00.000Z",
+      "outlet": "WCBD News 2",
+      "headline": "Judge denies Alex Murdaugh’s motion to reconsider dismissal of indictments",
+      "url": "https://www.counton2.com/news/judge-denies-alex-murdaughs-motion-to-reconsider-dismissal-of-indictments/",
       "flag": "verdict-watch"
     },
     {
@@ -236,6 +257,13 @@
       "outlet": "via MSN",
       "headline": "Judge: Original Alex Murdaugh murder indictments will not be dismissed",
       "url": "https://www.msn.com/en-us/news/other/judge-original-alex-murdaugh-murder-indictments-will-not-be-dismissed/ar-AA2hSNAd",
+      "flag": "verdict-watch"
+    },
+    {
+      "ts": "2026-11-20T13:17:42.000Z",
+      "outlet": "via MSN",
+      "headline": "Here's how Judge McCaslin ruled on original indictments in the Murdaugh case",
+      "url": "https://www.msn.com/en-us/news/other/heres-how-judge-mccaslin-ruled-on-original-indictments-in-the-murdaugh-case/ar-AA2hSWfl",
       "flag": "verdict-watch"
     },
     {
@@ -671,43 +699,9 @@
       "headline": "Could Alex Murdaugh’s murder charges be thrown out over 'police lies'?",
       "url": "https://www.msn.com/en-ie/news/other/could-alex-murdaugh-s-murder-charges-be-thrown-out-over-police-lies/ar-AA2hlKp4",
       "flag": null
-    },
-    {
-      "ts": "2026-11-12T23:43:00.000Z",
-      "outlet": "courtroominsider.com",
-      "headline": "WATCH LIVE: Alex Murdaugh asks judge to throw out grand jury murder indictments",
-      "url": "https://www.courtroominsider.com/2026/11/watch-live-alex-murdaugh-asks-judge-to-throw-out-grand-jury-murder-indictments/",
-      "flag": "verdict-watch"
-    },
-    {
-      "ts": "2026-11-12T23:00:00.000Z",
-      "outlet": "The State",
-      "headline": "Live Updates: Will Murdaugh’s murder indictment be dismissed?",
-      "url": "https://www.thestate.com/news/local/crime/article318049846.html",
-      "flag": "verdict-watch"
-    },
-    {
-      "ts": "2026-11-12T21:01:00.000Z",
-      "outlet": "AP",
-      "headline": "Alex Murdaugh wants murder indictments dismissed, saying agent lied to grand jury",
-      "url": "https://apnews.com/article/alex-murdaugh-killings-pretrial-hearing-c9260af3981cf71efacb42377d93326d",
-      "flag": "verdict-watch"
-    },
-    {
-      "ts": "2026-11-12T16:29:22.000Z",
-      "outlet": "via MSN",
-      "headline": "Sumter clerk says court is prepared for Murdaugh retrial as jury safeguards face scrutiny",
-      "url": "https://www.msn.com/en-us/news/other/sumter-clerk-says-court-is-prepared-for-murdaugh-retrial-as-jury-safeguards-face-scrutiny/ar-AA2hklDT",
-      "flag": null
     }
   ],
   "seen": [
-    "39mzhv",
-    "1upkjxm",
-    "gv13di",
-    "1ugwlwr",
-    "oh0ei",
-    "g8xqk4",
     "1gdajl4",
     "1utdf0k",
     "1blwbw3",
@@ -1301,6 +1295,12 @@
     "1hnvxxv",
     "1dtr03r",
     "1gfgaxl",
-    "1bj7hac"
+    "1bj7hac",
+    "1gffxy1",
+    "1gfgevl",
+    "1gfgck6",
+    "9f4c0i",
+    "1gewa94",
+    "refhub"
   ]
 }

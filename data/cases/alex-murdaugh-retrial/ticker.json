@@ -1,6 +1,13 @@
 {
   "items": [
     {
+      "ts": "2026-12-04T23:39:56.000Z",
+      "outlet": "WLTX News19",
+      "headline": "Judge denies Alex Murdaugh's request to reconsider ruling keeping murder indictments in place",
+      "url": "https://www.wltx.com/article/news/special-reports/alex-murdaugh/judge-denies-alex-murdaughs-reconsider-ruling-murder-indictments-place/101-ab081e33-01ec-4b92-bae6-f794b8ac1dd3",
+      "flag": "verdict-watch"
+    },
+    {
       "ts": "2026-12-04T16:15:55.000Z",
       "outlet": "WLTX News19",
       "headline": "Buster Murdaugh resolves defamation claims against Gannett, editor; Netflix lawsuit continues",
@@ -692,17 +699,9 @@
       "headline": "Sumter clerk says court is prepared for Murdaugh retrial as jury safeguards face scrutiny",
       "url": "https://www.msn.com/en-us/news/other/sumter-clerk-says-court-is-prepared-for-murdaugh-retrial-as-jury-safeguards-face-scrutiny/ar-AA2hklDT",
       "flag": null
-    },
-    {
-      "ts": "2026-11-12T16:00:00.000Z",
-      "outlet": "usnews.com",
-      "headline": "Alex Murdaugh Wants Murder Indictments Dismissed, Saying Agent Lied to Grand Jury",
-      "url": "https://www.usnews.com/news/us/articles/2026-11-13/alex-murdaugh-wants-murder-indictments-dismissed-saying-agent-lied-to-grand-jury",
-      "flag": "verdict-watch"
     }
   ],
   "seen": [
-    "h368r5",
     "39mzhv",
     "1upkjxm",
     "gv13di",
@@ -1301,6 +1300,7 @@
     "1cvyjy8",
     "1hnvxxv",
     "1dtr03r",
-    "1gfgaxl"
+    "1gfgaxl",
+    "1bj7hac"
   ]
 }

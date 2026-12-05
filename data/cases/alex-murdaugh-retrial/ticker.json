@@ -32,6 +32,13 @@
       "ts": "2026-12-04T14:31:14.000Z",
       "outlet": "via MSN",
       "headline": "Judge again denies Murdaugh’s request to dismiss indictments ahead of April retrial",
+      "url": "https://www.msn.com/en-us/news/other/judge-again-denies-murdaugh-s-request-to-dismiss-indictments-ahead-of-april-retrial/ar-AA2iSxOC",
+      "flag": "verdict-watch"
+    },
+    {
+      "ts": "2026-12-04T14:31:14.000Z",
+      "outlet": "via MSN",
+      "headline": "Judge again denies Murdaugh’s request to dismiss indictments ahead of April retrial",
       "url": "https://www.msn.com/en-us/news/other/judge-again-denies-murdaugh-s-request-to-dismiss-indictments-ahead-of-april-retrial/ar-AA2iThmk",
       "flag": "verdict-watch"
     },
@@ -692,17 +699,9 @@
       "headline": "Could Alex Murdaugh’s murder charges be thrown out over police lies?",
       "url": "https://www.msn.com/en-us/news/other/could-alex-murdaugh-s-murder-charges-be-thrown-out-over-police-lies/ar-AA2hlF7j",
       "flag": null
-    },
-    {
-      "ts": "2026-11-13T00:56:57.000Z",
-      "outlet": "via MSN",
-      "headline": "Could Alex Murdaugh’s murder charges be thrown out over 'police lies'?",
-      "url": "https://www.msn.com/en-ie/news/other/could-alex-murdaugh-s-murder-charges-be-thrown-out-over-police-lies/ar-AA2hlKp4",
-      "flag": null
     }
   ],
   "seen": [
-    "1gdajl4",
     "1utdf0k",
     "1blwbw3",
     "xtoahz",
@@ -1301,6 +1300,7 @@
     "1gfgck6",
     "9f4c0i",
     "1gewa94",
-    "refhub"
+    "refhub",
+    "1gfg3so"
   ]
 }

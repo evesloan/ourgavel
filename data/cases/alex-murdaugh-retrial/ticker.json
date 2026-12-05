@@ -246,6 +246,13 @@
       "flag": "verdict-watch"
     },
     {
+      "ts": "2026-11-20T13:36:00.000Z",
+      "outlet": "abc11.com",
+      "headline": "Judge denies Alex Murdaugh's bid to dismiss murder charges",
+      "url": "https://abc11.com/story/judge-denies-alex-murdaughs-bid-dismiss-murder-charges/20060596/",
+      "flag": "verdict-watch"
+    },
+    {
       "ts": "2026-11-20T13:35:54.000Z",
       "outlet": "via MSN",
       "headline": "Disgraced legal dynasty heir Alex Murdaugh loses Hail Mary bid to toss murder charges",
@@ -327,6 +334,13 @@
       "outlet": "ABC7 Los Angeles",
       "headline": "Judge denies Alex Murdaugh's bid to dismiss murder charges",
       "url": "https://abc7.com/story/judge-denies-alex-murdaughs-bid-dismiss-murder-charges/20060596/",
+      "flag": "verdict-watch"
+    },
+    {
+      "ts": "2026-11-20T04:54:00.000Z",
+      "outlet": "mynorthwest.com",
+      "headline": "Judge refuses to dismiss Alex Murdaugh’s original indictments in killings of his wife and son",
+      "url": "https://mynorthwest.com/national/judge-refuses-to-dismiss-alex-murdaughs-original-indictments-in-killings-of-his-wife-and-son/4302865",
       "flag": "verdict-watch"
     },
     {
@@ -685,29 +699,9 @@
       "headline": "Judge to hear Murdaugh defense request as case shifts toward Sumter retrial",
       "url": "https://www.msn.com/en-us/news/other/judge-to-hear-murdaugh-defense-request-as-case-shifts-toward-sumter-retrial/ar-AA2hmMQK",
       "flag": null
-    },
-    {
-      "ts": "2026-11-13T02:43:00.000Z",
-      "outlet": "newsnationnow.com",
-      "headline": "Alex Murdaugh’s defense to question evidence in bid to avoid retrial",
-      "url": "https://www.newsnationnow.com/crime/murdaugh-murder-trial/alex-murdaugh-evidence-hearing-retrial/",
-      "flag": null
-    },
-    {
-      "ts": "2026-11-13T01:13:01.000Z",
-      "outlet": "via MSN",
-      "headline": "Could Alex Murdaugh’s murder charges be thrown out over ‘police lies’?",
-      "url": "https://www.msn.com/en-gb/news/news/could-alex-murdaugh-s-murder-charges-be-thrown-out-over-police-lies/ar-AA2hkUyB",
-      "flag": null
     }
   ],
   "seen": [
-    "xtoahz",
-    "agb9ss",
-    "130sca1",
-    "11enx8i",
-    "c4a8gs",
-    "1p7oq8x",
     "1gasnsl",
     "1gaytfj",
     "1g9z8j1",
@@ -1301,6 +1295,12 @@
     "refhub",
     "1gfg3so",
     "yok2fz",
-    "1gfgfq4"
+    "1gfgfq4",
+    "1w2x2mc",
+    "h4kkoz",
+    "1werw4h",
+    "17jgk5p",
+    "1vhxkz9",
+    "1pjgi4q"
   ]
 }

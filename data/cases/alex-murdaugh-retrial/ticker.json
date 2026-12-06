@@ -1,6 +1,13 @@
 {
   "items": [
     {
+      "ts": "2026-12-06T10:02:00.000Z",
+      "outlet": "timesfreepress.com",
+      "headline": "In Ringgold, Murdaugh’s attorney says impartial jury for upcoming retrial ‘tough’ to find",
+      "url": "https://www.timesfreepress.com/news/2026/dec/06/in-ringgold-alex-murdaughs-attorney-says-impartial-jury-for-upcoming-retrial-tough-to-find/",
+      "flag": null
+    },
+    {
       "ts": "2026-12-04T23:39:56.000Z",
       "outlet": "WLTX News19",
       "headline": "Judge denies Alex Murdaugh's request to reconsider ruling keeping murder indictments in place",
@@ -692,17 +699,9 @@
       "headline": "Alex Murdaugh's attorneys seek dismissal of murder indictments at Friday hearing",
       "url": "https://www.wltx.com/article/news/special-reports/alex-murdaugh/alex-murdaugh-hearing-november-13/101-18e50b33-fca4-47b8-bf11-16a201811064",
       "flag": "verdict-watch"
-    },
-    {
-      "ts": "2026-11-13T04:44:43.000Z",
-      "outlet": "via MSN",
-      "headline": "Alex Murdaugh returns to Lexington County court for further retrial proceedings",
-      "url": "https://www.msn.com/en-us/news/other/alex-murdaugh-returns-to-lexington-county-court-for-further-retrial-proceedings/ar-AA2hnoLe",
-      "flag": null
     }
   ],
   "seen": [
-    "1g9z8j1",
     "1g9zmkh",
     "1g9xps0",
     "1g9zoh8",
@@ -1301,6 +1300,7 @@
     "1vhxkz9",
     "1pjgi4q",
     "rrxg5",
-    "gpc7vs"
+    "gpc7vs",
+    "x45q38"
   ]
 }

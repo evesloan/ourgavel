@@ -331,6 +331,13 @@
     },
     {
       "ts": "2026-11-20T05:36:00.000Z",
+      "outlet": "abc7ny.com",
+      "headline": "Judge denies Alex Murdaugh's bid to dismiss murder charges",
+      "url": "https://abc7ny.com/story/judge-denies-alex-murdaughs-bid-dismiss-murder-charges/20060596/",
+      "flag": "verdict-watch"
+    },
+    {
+      "ts": "2026-11-20T05:36:00.000Z",
       "outlet": "ABC7 Los Angeles",
       "headline": "Judge denies Alex Murdaugh's bid to dismiss murder charges",
       "url": "https://abc7.com/story/judge-denies-alex-murdaughs-bid-dismiss-murder-charges/20060596/",
@@ -692,17 +699,9 @@
       "headline": "Alex Murdaugh returns to Lexington County court for further retrial proceedings",
       "url": "https://www.msn.com/en-us/news/other/alex-murdaugh-returns-to-lexington-county-court-for-further-retrial-proceedings/ar-AA2hnoLe",
       "flag": null
-    },
-    {
-      "ts": "2026-11-13T04:22:39.000Z",
-      "outlet": "via MSN",
-      "headline": "Judge to hear Murdaugh defense request as case shifts toward Sumter retrial",
-      "url": "https://www.msn.com/en-us/news/other/judge-to-hear-murdaugh-defense-request-as-case-shifts-toward-sumter-retrial/ar-AA2hmMQK",
-      "flag": null
     }
   ],
   "seen": [
-    "1gaytfj",
     "1g9z8j1",
     "1g9zmkh",
     "1g9xps0",
@@ -1301,6 +1300,7 @@
     "17jgk5p",
     "1vhxkz9",
     "1pjgi4q",
-    "rrxg5"
+    "rrxg5",
+    "gpc7vs"
   ]
 }

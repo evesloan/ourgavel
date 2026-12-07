@@ -1,6 +1,13 @@
 {
   "items": [
     {
+      "ts": "2026-12-07T02:13:00.000Z",
+      "outlet": "The State",
+      "headline": "Murdaugh Judge McCaslin nixes defense bid for new indictments — again",
+      "url": "https://www.thestate.com/news/local/crime/article318428591.html",
+      "flag": "verdict-watch"
+    },
+    {
       "ts": "2026-12-06T10:02:00.000Z",
       "outlet": "timesfreepress.com",
       "headline": "In Ringgold, Murdaugh’s attorney says impartial jury for upcoming retrial ‘tough’ to find",
@@ -692,17 +699,9 @@
       "headline": "Alex Murdaugh defense lawyers asks judge to dismiss double-murder indictment",
       "url": "https://www.postandcourier.com/murdaugh-updates/alex-murdaugh-double-murder-indictment-grand-jury/article_8c738ee6-6c40-445d-8a6e-49ad619f41a8.html",
       "flag": "verdict-watch"
-    },
-    {
-      "ts": "2026-11-13T05:52:00.000Z",
-      "outlet": "UPI",
-      "headline": "Alex Murdaugh has hearing on indictments, testimony",
-      "url": "https://www.upi.com/Top_News/US/2026/11/13/south-carolina-alex-murdaugh-indictment-hearing/2751794592790/",
-      "flag": "verdict-watch"
     }
   ],
   "seen": [
-    "1g9z4lm",
     "1g9yqno",
     "1g9z0qa",
     "1g9y14l",
@@ -1301,6 +1300,7 @@
     "x45q38",
     "futrdl",
     "1y4sxd0",
-    "8kj43c"
+    "8kj43c",
+    "159vqip"
   ]
 }

@@ -1,6 +1,20 @@
 {
   "items": [
     {
+      "ts": "2026-12-07T13:30:00.000Z",
+      "outlet": "FITSNews",
+      "headline": "Murdaugh ‘Egg Juror’ Files: Still Seeking Answers",
+      "url": "https://www.fitsnews.com/2026/12/07/murdaugh-egg-juror-still-seeking/",
+      "flag": null
+    },
+    {
+      "ts": "2026-12-07T13:17:00.000Z",
+      "outlet": "wsav.com",
+      "headline": "Judge denies Alex Murdaugh’s motion to reconsider dismissal of indictments",
+      "url": "https://www.wsav.com/news/local-news/south-carolina-news/judge-denies-alex-murdaughs-motion-to-reconsider-dismissal-of-indictments/",
+      "flag": "verdict-watch"
+    },
+    {
       "ts": "2026-12-07T02:13:00.000Z",
       "outlet": "The State",
       "headline": "Murdaugh Judge McCaslin nixes defense bid for new indictments — again",
@@ -685,26 +699,9 @@
       "headline": "Alex Murdaugh pushes for murder indictments dismissed, alleging investigator lied to grand jury",
       "url": "https://www.msn.com/en-us/news/other/alex-murdaugh-pushes-for-murder-indictments-dismissed-alleging-investigator-lied-to-grand-jury/ar-AA2hnZdw",
       "flag": "verdict-watch"
-    },
-    {
-      "ts": "2026-11-13T06:58:00.000Z",
-      "outlet": "wsav.com",
-      "headline": "WATCH LIVE: Alex Murdaugh evidentiary hearing in Lexington County",
-      "url": "https://www.wsav.com/news/watch-live-alex-murdaugh-evidentiary-hearing-in-lexington-county/",
-      "flag": null
-    },
-    {
-      "ts": "2026-11-13T06:20:00.000Z",
-      "outlet": "The Post and Courier",
-      "headline": "Alex Murdaugh defense lawyers asks judge to dismiss double-murder indictment",
-      "url": "https://www.postandcourier.com/murdaugh-updates/alex-murdaugh-double-murder-indictment-grand-jury/article_8c738ee6-6c40-445d-8a6e-49ad619f41a8.html",
-      "flag": "verdict-watch"
     }
   ],
   "seen": [
-    "1g9z0qa",
-    "1g9y14l",
-    "1fp4vqx",
     "oyml6q",
     "1g9zf6d",
     "uqgus8",
@@ -1301,6 +1298,9 @@
     "1y4sxd0",
     "8kj43c",
     "159vqip",
-    "ldnech"
+    "ldnech",
+    "1gev252",
+    "1ggqedw",
+    "6l5jks"
   ]
 }

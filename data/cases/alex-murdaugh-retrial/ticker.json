@@ -233,6 +233,13 @@
     },
     {
       "ts": "2026-11-20T13:52:00.000Z",
+      "outlet": "Boston Herald",
+      "headline": "Judge refuses to dismiss Alex Murdaugh’s original indictments in killings of his wife and son",
+      "url": "https://www.bostonherald.com/2026/11/20/alex-murdaugh-murder-charges-indictment-judge/",
+      "flag": "verdict-watch"
+    },
+    {
+      "ts": "2026-11-20T13:52:00.000Z",
       "outlet": "wjcl.com",
       "headline": "Alex Murdaugh retrial moves forward after South Carolina judge refuses to toss murder indictments",
       "url": "https://www.wjcl.com/article/alex-murdaugh-retrial-south-carolina-judge-ruling/74494590",
@@ -692,19 +699,9 @@
       "headline": "Alex Murdaugh has hearing on indictments, testimony",
       "url": "https://www.upi.com/Top_News/US/2026/11/13/south-carolina-alex-murdaugh-indictment-hearing/2751794592790/",
       "flag": "verdict-watch"
-    },
-    {
-      "ts": "2026-11-13T05:33:00.000Z",
-      "outlet": "WLTX News19",
-      "headline": "Alex Murdaugh's attorneys seek dismissal of murder indictments at Friday hearing",
-      "url": "https://www.wltx.com/article/news/special-reports/alex-murdaugh/alex-murdaugh-hearing-november-13/101-18e50b33-fca4-47b8-bf11-16a201811064",
-      "flag": "verdict-watch"
     }
   ],
   "seen": [
-    "1g9zmkh",
-    "1g9xps0",
-    "1g9zoh8",
     "1g9z4lm",
     "1g9yqno",
     "1g9z0qa",
@@ -1301,6 +1298,9 @@
     "1pjgi4q",
     "rrxg5",
     "gpc7vs",
-    "x45q38"
+    "x45q38",
+    "futrdl",
+    "1y4sxd0",
+    "8kj43c"
   ]
 }

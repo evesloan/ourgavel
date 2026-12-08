@@ -1,6 +1,13 @@
 {
   "items": [
     {
+      "ts": "2026-12-08T13:33:37.000Z",
+      "outlet": "News4JAX",
+      "headline": "Appeals court to decide whether Gardner’s defense team should have access to Kirsten Bridegan’s phone in murder case",
+      "url": "https://www.news4jax.com/news/local/2026/12/08/appeals-court-to-decide-whether-gardners-defense-team-should-have-access-to-kirsten-bridegans-phone-in-murder-case/",
+      "flag": null
+    },
+    {
       "ts": "2026-11-16T11:47:27.000Z",
       "outlet": "News4JAX",
       "headline": "Accused gunman appears in court days after his former landlord sentenced to life in prison in Jared Bridegan murder",
@@ -494,6 +501,7 @@
     "1sngh3d",
     "6rgtyo",
     "pikef7",
-    "19xmkzg"
+    "19xmkzg",
+    "1sgby5y"
   ]
 }

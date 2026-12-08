@@ -1,6 +1,13 @@
 {
   "items": [
     {
+      "ts": "2026-12-08T05:12:53.000Z",
+      "outlet": "FOX5 Las Vegas",
+      "headline": "Body camera video shows police response after Tupac murder trial defense attorney was found dead",
+      "url": "https://www.fox5vegas.com/2026/12/08/body-camera-video-shows-police-response-after-tupac-murder-trial-defense-attorney-was-found-dead/",
+      "flag": null
+    },
+    {
       "ts": "2026-11-24T01:16:09.000Z",
       "outlet": "8 News Now",
       "headline": "911 audiotapes reveal what happened after discovery of 'Keffe D' lawyer's body",
@@ -692,13 +699,6 @@
       "headline": "EXCLUSIVE: ‘Nothing to do with nobody's murder’: Keffe D says he didn't kill Tupac or Biggie, but knows who did",
       "url": "https://www.8newsnow.com/news/tupac-murder-trial/keffe-d-says-he-didnt-kill-tupac-or-biggie-but-knows-who-did/",
       "flag": null
-    },
-    {
-      "ts": "2026-08-03T21:20:52.000Z",
-      "outlet": "8 News Now",
-      "headline": "Witness list released for Keffe D Tupac murder trial; Suge Knight, Lombardo, others to testify",
-      "url": "https://www.8newsnow.com/news/tupac-murder-trial/witness-list-released-for-keefe-d-tupac-murder-trial-suge-knight-lombardo-others-to-testify/",
-      "flag": null
     }
   ],
   "seen": [
@@ -825,6 +825,7 @@
     "l0r0c3",
     "69wcdu",
     "1v28a6v",
-    "1mvjh86"
+    "1mvjh86",
+    "19d4jkm"
   ]
 }

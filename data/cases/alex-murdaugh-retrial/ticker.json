@@ -1,6 +1,13 @@
 {
   "items": [
     {
+      "ts": "2026-12-09T16:00:43.000Z",
+      "outlet": "FITSNews",
+      "headline": "Becky Hill’s Son Illegally Recorded 152 Calls in Weeks-long Wiretap, SLED Says",
+      "url": "https://www.fitsnews.com/2026/12/09/becky-hills-son-illegally-recorded-152-calls/",
+      "flag": null
+    },
+    {
       "ts": "2026-12-07T13:30:00.000Z",
       "outlet": "FITSNews",
       "headline": "Murdaugh ‘Egg Juror’ Files: Still Seeking Answers",
@@ -692,17 +699,9 @@
       "headline": "Alex Murdaugh wants murder indictments dismissed, saying agent lied to grand jury",
       "url": "https://www.nbcnews.com/news/us-news/alex-murdaugh-wants-murder-indictments-dismissed-saying-agent-lied-gra-rcna609161",
       "flag": "verdict-watch"
-    },
-    {
-      "ts": "2026-11-13T07:30:00.000Z",
-      "outlet": "via MSN",
-      "headline": "Alex Murdaugh pushes for murder indictments dismissed, alleging investigator lied to grand jury",
-      "url": "https://www.msn.com/en-us/news/other/alex-murdaugh-pushes-for-murder-indictments-dismissed-alleging-investigator-lied-to-grand-jury/ar-AA2hnZdw",
-      "flag": "verdict-watch"
     }
   ],
   "seen": [
-    "1gayrpk",
     "1fnbe18",
     "1a3qv9n",
     "1ga0a0a",
@@ -1301,6 +1300,7 @@
     "6l5jks",
     "1geuw7v",
     "1gc0pgi",
-    "1czx0g2"
+    "1czx0g2",
+    "gzwl92"
   ]
 }

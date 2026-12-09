@@ -1,6 +1,13 @@
 {
   "items": [
     {
+      "ts": "2026-12-09T13:15:00.000Z",
+      "outlet": "xxlmag.com",
+      "headline": "OTF Jam Does First Interview From Prison After Lil Durk Trial, Makes Wild Claims About Future and Durk",
+      "url": "https://www.xxlmag.com/otf-jam-prison-interview-lil-durk-future/",
+      "flag": null
+    },
+    {
       "ts": "2026-11-26T12:00:00.000Z",
       "outlet": "AllHipHop",
       "headline": "King Von’s “Took Her To The O” Reaches 1 Billion Spotify Streams",
@@ -692,13 +699,6 @@
       "headline": "Lil Durk Trial Updates: Prosecution Case Winding Down",
       "url": "https://thesource.com/2026/09/01/lil-durk-trial-updates-prosecution-case-winding-down/",
       "flag": null
-    },
-    {
-      "ts": "2026-09-01T13:09:36.000Z",
-      "outlet": "via MSN",
-      "headline": "OTF Vonnie admits role in failed 2021 Quando Rondo hit, says Lil Durk ordered it before deadly 2022 plot",
-      "url": "https://www.msn.com/en-us/crime/general/otf-vonnie-admits-role-in-failed-2021-quando-rondo-hit-says-lil-durk-ordered-it-before-deadly-2022-plot/ar-AA2bmxTj",
-      "flag": null
     }
   ],
   "seen": [
@@ -935,6 +935,7 @@
     "3ckff2",
     "xi37mi",
     "1gvtuk",
-    "orbucy"
+    "orbucy",
+    "1p6wd8y"
   ]
 }

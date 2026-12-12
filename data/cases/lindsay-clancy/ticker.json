@@ -1,6 +1,20 @@
 {
   "items": [
     {
+      "ts": "2026-12-12T16:14:00.000Z",
+      "outlet": "WCVB",
+      "headline": "Lindsay Clancy defense asks for ex-husband’s phone records in new filing",
+      "url": "https://www.wcvb.com/article/lindsay-clancy-patrick-clancy-phone-records/74684080",
+      "flag": null
+    },
+    {
+      "ts": "2026-12-12T15:10:57.000Z",
+      "outlet": "Boston 25 News",
+      "headline": "Lindsay Clancy’s defense seeks ex-husband’s cellphone records, additional surveillance footage",
+      "url": "https://www.boston25news.com/news/local/lindsay-clancys-defense-seeks-ex-husbands-cellphone-records-additional-surveillance-footage/EFR22OL6MNEAXLVFJLKPOR7I2A/",
+      "flag": null
+    },
+    {
       "ts": "2026-12-04T16:26:42.000Z",
       "outlet": "Court TV",
       "headline": "Lindsay Clancy appeal claims jury deliberations were ‘hijacked’ by holdout juror",
@@ -685,20 +699,6 @@
       "headline": "‘Where’s the evidence that she did this?’: Lindsay Clancy’s lawyer attacks case against her at first hearing after mistrial",
       "url": "https://www.boston.com/news/crime/2026/09/29/lindsay-clancy-hearing-september-29/",
       "flag": "verdict-watch"
-    },
-    {
-      "ts": "2026-09-29T19:53:00.000Z",
-      "outlet": "WCVB",
-      "headline": "Reddington’s apparent reversal stuns in Lindsay Clancy hearing",
-      "url": "https://www.wcvb.com/article/kevin-reddington-lindsay-clancy-evidence-argument-barretto-response-sept-29/73946654",
-      "flag": null
-    },
-    {
-      "ts": "2026-09-29T18:08:24.000Z",
-      "outlet": "Court TV",
-      "headline": "Judge weighs dismissing charges against Lindsay Clancy after attorney blasts ‘total and complete lack of evidence’",
-      "url": "https://www.courttv.com/news/judge-weighs-dismissing-charges-against-lindsay-clancy-after-attorney-blasts-total-and-complete-lack-of-evidence/",
-      "flag": null
     }
   ],
   "seen": [
@@ -1123,6 +1123,8 @@
     "qx90hc",
     "jqxjia",
     "voz72i",
-    "1tkypcq"
+    "1tkypcq",
+    "4kutt4",
+    "1lchzae"
   ]
 }

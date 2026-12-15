@@ -1,6 +1,13 @@
 {
   "items": [
     {
+      "ts": "2026-12-14T14:45:43.000Z",
+      "outlet": "via MSN",
+      "headline": "Drew Findling praises J Cole for letter he wrote in support of Lil Durk's bond request",
+      "url": "https://www.msn.com/en-us/entertainment/music/drew-findling-praises-j-cole-for-letter-he-wrote-in-support-of-lil-durk-s-bond-request/ar-AA2jybnv",
+      "flag": null
+    },
+    {
       "ts": "2026-12-09T13:15:00.000Z",
       "outlet": "xxlmag.com",
       "headline": "OTF Jam Does First Interview From Prison After Lil Durk Trial, Makes Wild Claims About Future and Durk",
@@ -692,13 +699,6 @@
       "headline": "Lil Durk Trial: Explosive Claims About the Quando Rondo’s Cousin’s Shooting",
       "url": "https://thesource.com/2026/09/01/lil-durk-trial-explosive-claims-about-the-quando-rondos-cousins-shooting/",
       "flag": null
-    },
-    {
-      "ts": "2026-09-01T13:43:00.000Z",
-      "outlet": "thesource.com",
-      "headline": "Lil Durk Trial Updates: Prosecution Case Winding Down",
-      "url": "https://thesource.com/2026/09/01/lil-durk-trial-updates-prosecution-case-winding-down/",
-      "flag": null
     }
   ],
   "seen": [
@@ -937,6 +937,7 @@
     "1gvtuk",
     "orbucy",
     "1p6wd8y",
-    "1gfq7mc"
+    "1gfq7mc",
+    "1gg39zl"
   ]
 }

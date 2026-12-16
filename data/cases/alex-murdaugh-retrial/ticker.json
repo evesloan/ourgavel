@@ -303,6 +303,13 @@
     },
     {
       "ts": "2026-11-20T13:36:00.000Z",
+      "outlet": "abc7news.com",
+      "headline": "Judge denies Alex Murdaugh's bid to dismiss murder charges",
+      "url": "https://abc7news.com/story/judge-denies-alex-murdaughs-bid-dismiss-murder-charges/20060596/",
+      "flag": "verdict-watch"
+    },
+    {
+      "ts": "2026-11-20T13:36:00.000Z",
       "outlet": "abc30.com",
       "headline": "Judge denies Alex Murdaugh's bid to dismiss murder charges",
       "url": "https://abc30.com/story/judge-denies-alex-murdaughs-bid-dismiss-murder-charges/20060596/",
@@ -344,10 +351,10 @@
       "flag": "verdict-watch"
     },
     {
-      "ts": "2026-11-20T13:17:42.000Z",
-      "outlet": "via MSN",
-      "headline": "Here's how Judge McCaslin ruled on original indictments in the Murdaugh case",
-      "url": "https://www.msn.com/en-us/news/other/heres-how-judge-mccaslin-ruled-on-original-indictments-in-the-murdaugh-case/ar-AA2hSWfl",
+      "ts": "2026-11-20T13:17:00.000Z",
+      "outlet": "The State",
+      "headline": "Here’s how Judge McCaslin ruled on original indictments in the Murdaugh case",
+      "url": "https://www.thestate.com/news/local/crime/article318178420.html",
       "flag": "verdict-watch"
     },
     {
@@ -692,21 +699,9 @@
       "headline": "Alex Murdaugh lawyers say top investigator lied to grand jury, want murder indictments tossed",
       "url": "https://www.cbsnews.com/news/alex-murdaugh-wants-murder-indictments-dismissed/",
       "flag": "verdict-watch"
-    },
-    {
-      "ts": "2026-11-13T08:42:34.000Z",
-      "outlet": "via MSN",
-      "headline": "Alex Murdaugh defense alleges false evidence presented to grand jury",
-      "url": "https://www.msn.com/en-us/news/other/alex-murdaugh-defense-alleges-false-evidence-presented-to-grand-jury/ar-AA2hnI7O",
-      "flag": null
     }
   ],
   "seen": [
-    "1g9uzs0",
-    "kxtgm9",
-    "of5tcz",
-    "1fngq3v",
-    "xlnip1",
     "w6a3iz",
     "13zrc5b",
     "1plki6j",
@@ -1301,6 +1296,11 @@
     "gzwl92",
     "cug0xz",
     "1gey345",
-    "1gey6pq"
+    "1gey6pq",
+    "1xqb8y3",
+    "xj0cf1",
+    "1jwhp00",
+    "1f9xui8",
+    "1h64l5g"
   ]
 }

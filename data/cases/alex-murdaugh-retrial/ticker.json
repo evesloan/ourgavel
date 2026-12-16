@@ -1,6 +1,13 @@
 {
   "items": [
     {
+      "ts": "2026-12-16T22:45:01.000Z",
+      "outlet": "FITSNews",
+      "headline": "Becky Hill Admits To 60 Ethics Violations",
+      "url": "https://www.fitsnews.com/2026/12/16/becky-hill-admits-to-60-ethics-violations/",
+      "flag": null
+    },
+    {
       "ts": "2026-12-09T16:00:43.000Z",
       "outlet": "FITSNews",
       "headline": "Becky Hill’s Son Illegally Recorded 152 Calls in Weeks-long Wiretap, SLED Says",
@@ -692,17 +699,9 @@
       "headline": "Live: Alex Murdaugh defense alleges false evidence presented to grand jury",
       "url": "https://www.msn.com/en-us/news/other/live-alex-murdaugh-defense-alleges-false-evidence-presented-to-grand-jury/ar-AA2hnATK",
       "flag": null
-    },
-    {
-      "ts": "2026-11-13T08:49:00.000Z",
-      "outlet": "CBS News",
-      "headline": "Alex Murdaugh lawyers say top investigator lied to grand jury, want murder indictments tossed",
-      "url": "https://www.cbsnews.com/news/alex-murdaugh-wants-murder-indictments-dismissed/",
-      "flag": "verdict-watch"
     }
   ],
   "seen": [
-    "w6a3iz",
     "13zrc5b",
     "1plki6j",
     "18b280f",
@@ -1301,6 +1300,7 @@
     "xj0cf1",
     "1jwhp00",
     "1f9xui8",
-    "1h64l5g"
+    "1h64l5g",
+    "1wxdiae"
   ]
 }

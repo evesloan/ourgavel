@@ -169,6 +169,13 @@
       "flag": "verdict-watch"
     },
     {
+      "ts": "2026-11-23T20:21:00.000Z",
+      "outlet": "wtoc.com",
+      "headline": "Murdaugh Case",
+      "url": "https://www.wtoc.com/news/lowcountry/murdaugh-case/",
+      "flag": null
+    },
+    {
       "ts": "2026-11-23T09:28:00.000Z",
       "outlet": "The State",
       "headline": "Murdaugh lawyers tell judge she’s ‘wrong’ on facts and law in indictment matter",
@@ -692,17 +699,9 @@
       "headline": "Alex Murdaugh’s lawyers seek dismissal of murder charges ahead of 2027 retrial",
       "url": "https://www.hindustantimes.com/world-news/us-news/alex-murdaugh-s-lawyers-seek-dismissal-of-murder-charges-ahead-of-2027-retrial-101794591174677.html",
       "flag": "verdict-watch"
-    },
-    {
-      "ts": "2026-11-13T09:46:40.000Z",
-      "outlet": "via MSN",
-      "headline": "Alex Murdaugh defense alleges false evidence presented to grand jury",
-      "url": "https://www.msn.com/en-us/news/other/alex-murdaugh-defense-alleges-false-evidence-presented-to-grand-jury/ar-AA2hnVaV",
-      "flag": null
     }
   ],
   "seen": [
-    "1plki6j",
     "18b280f",
     "1g9zde2",
     "g9im5h",
@@ -1301,6 +1300,7 @@
     "1f9xui8",
     "1h64l5g",
     "1wxdiae",
-    "1gexd68"
+    "1gexd68",
+    "1etvxv6"
   ]
 }

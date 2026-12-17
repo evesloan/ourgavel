@@ -221,6 +221,13 @@
       "ts": "2026-11-21T05:06:00.000Z",
       "outlet": "via MSN",
       "headline": "Alex Murdaugh’s hail Mary to escape murder retrial backfires big time",
+      "url": "https://www.msn.com/en-in/news/other/alex-murdaugh-s-hail-mary-to-escape-murder-retrial-backfires-big-time/ar-AA2hUMuO",
+      "flag": null
+    },
+    {
+      "ts": "2026-11-21T05:06:00.000Z",
+      "outlet": "via MSN",
+      "headline": "Alex Murdaugh’s hail Mary to escape murder retrial backfires big time",
       "url": "https://www.msn.com/en-au/news/news/alex-murdaugh-s-hail-mary-to-escape-murder-retrial-backfires-big-time/ar-AA2hVvPp",
       "flag": null
     },
@@ -692,17 +699,9 @@
       "headline": "Alex Murdaugh defense alleges false evidence presented to grand jury",
       "url": "https://www.msn.com/en-us/news/other/alex-murdaugh-defense-alleges-false-evidence-presented-to-grand-jury/ar-AA2hnVaV",
       "flag": null
-    },
-    {
-      "ts": "2026-11-13T09:00:24.000Z",
-      "outlet": "via MSN",
-      "headline": "Live: Alex Murdaugh defense alleges false evidence presented to grand jury",
-      "url": "https://www.msn.com/en-us/news/other/live-alex-murdaugh-defense-alleges-false-evidence-presented-to-grand-jury/ar-AA2hnATK",
-      "flag": null
     }
   ],
   "seen": [
-    "13zrc5b",
     "1plki6j",
     "18b280f",
     "1g9zde2",
@@ -1301,6 +1300,7 @@
     "1jwhp00",
     "1f9xui8",
     "1h64l5g",
-    "1wxdiae"
+    "1wxdiae",
+    "1gexd68"
   ]
 }

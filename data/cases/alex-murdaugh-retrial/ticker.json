@@ -288,11 +288,25 @@
       "flag": "verdict-watch"
     },
     {
+      "ts": "2026-11-20T14:52:00.000Z",
+      "outlet": "ibtimes.co.uk",
+      "headline": "Alex Murdaugh Update: Judge Finds Blood and Shotgun Evidence Errors but Refuses To Drop Charges",
+      "url": "https://www.ibtimes.co.uk/alex-murdaugh-murder-indictments-retrial-1833721",
+      "flag": null
+    },
+    {
       "ts": "2026-11-20T14:45:00.000Z",
       "outlet": "The Greenville News",
       "headline": "Judge rejects Alex Murdaugh's bid to dismiss murder charges",
       "url": "https://www.greenvilleonline.com/story/news/crime/2026/11/20/alex-murdaugh-retrial-judge-refuses-to-dismiss-murder-charges/92846092007/",
       "flag": "verdict-watch"
+    },
+    {
+      "ts": "2026-11-20T14:12:00.000Z",
+      "outlet": "WCSC Live 5 News",
+      "headline": "The Murdaugh Cases",
+      "url": "https://www.live5news.com/news/murdaugh-death-investigation/",
+      "flag": null
     },
     {
       "ts": "2026-11-20T13:52:00.000Z",
@@ -685,25 +699,9 @@
       "headline": "Alex Murdaugh wants murder indictments dismissed, saying agent lied to grand jury",
       "url": "https://www.bostonherald.com/2026/11/13/alex-murdaugh-murder-indictments/",
       "flag": "verdict-watch"
-    },
-    {
-      "ts": "2026-11-13T10:37:00.000Z",
-      "outlet": "mercurynews.com",
-      "headline": "Alex Murdaugh wants murder indictments dismissed, saying agent lied to grand jury",
-      "url": "https://www.mercurynews.com/2026/11/13/alex-murdaugh-murder-indictments/",
-      "flag": "verdict-watch"
-    },
-    {
-      "ts": "2026-11-13T10:11:00.000Z",
-      "outlet": "hindustantimes.com",
-      "headline": "Alex Murdaugh’s lawyers seek dismissal of murder charges ahead of 2027 retrial",
-      "url": "https://www.hindustantimes.com/world-news/us-news/alex-murdaugh-s-lawyers-seek-dismissal-of-murder-charges-ahead-of-2027-retrial-101794591174677.html",
-      "flag": "verdict-watch"
     }
   ],
   "seen": [
-    "18b280f",
-    "1g9zde2",
     "g9im5h",
     "o9p05v",
     "1vuzt61",
@@ -1301,6 +1299,8 @@
     "1h64l5g",
     "1wxdiae",
     "1gexd68",
-    "1etvxv6"
+    "1etvxv6",
+    "jp4o9z",
+    "1hjmllf"
   ]
 }

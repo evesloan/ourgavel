@@ -1,6 +1,20 @@
 {
   "items": [
     {
+      "ts": "2026-12-18T19:03:10.000Z",
+      "outlet": "Boston 25 News",
+      "headline": "Lindsay Clancy’s attorney alleges flaws in crime scene investigation ahead of retrial",
+      "url": "https://www.boston25news.com/news/local/lindsay-clancys-attorney-alleges-flaws-crime-scene-investigation-ahead-retrial/A6AOJB4Y3JCERJAER6N7WHWUEA/",
+      "flag": null
+    },
+    {
+      "ts": "2026-12-18T18:46:00.000Z",
+      "outlet": "WCVB",
+      "headline": "Lindsay Clancy seeks court orders in pursuit of potential new evidence",
+      "url": "https://www.wcvb.com/article/lindsay-clancy-reddington-evidence-motions-dec-18-2026/74745444",
+      "flag": null
+    },
+    {
       "ts": "2026-12-12T16:14:00.000Z",
       "outlet": "WCVB",
       "headline": "Lindsay Clancy defense asks for ex-husband’s phone records in new filing",
@@ -685,20 +699,6 @@
       "headline": "Lindsay Clancy’s lawyer makes stunning new argument: Where’s the proof she did it?",
       "url": "https://www.boston25news.com/news/local/lindsay-clancys-lawyer-makes-stunning-new-argument-wheres-proof-she-did-it/BU5UHJ5QENHWXDUAAWUDF5X6VU/",
       "flag": null
-    },
-    {
-      "ts": "2026-09-30T08:41:53.000Z",
-      "outlet": "NBC10 Boston",
-      "headline": "When could a second Lindsay Clancy trial be held?",
-      "url": "https://www.nbcboston.com/news/local/lindsay-clancy-trial-update-yesterday-hearing/4023221/",
-      "flag": null
-    },
-    {
-      "ts": "2026-09-29T20:54:28.000Z",
-      "outlet": "Boston.com",
-      "headline": "‘Where’s the evidence that she did this?’: Lindsay Clancy’s lawyer attacks case against her at first hearing after mistrial",
-      "url": "https://www.boston.com/news/crime/2026/09/29/lindsay-clancy-hearing-september-29/",
-      "flag": "verdict-watch"
     }
   ],
   "seen": [
@@ -1125,6 +1125,8 @@
     "voz72i",
     "1tkypcq",
     "4kutt4",
-    "1lchzae"
+    "1lchzae",
+    "1gvv44r",
+    "8ma8zb"
   ]
 }

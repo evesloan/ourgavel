@@ -1,6 +1,13 @@
 {
   "items": [
     {
+      "ts": "2026-12-18T21:40:05.000Z",
+      "outlet": "FITSNews",
+      "headline": "Murdaugh ‘Egg Juror’ Files: Far From Settled",
+      "url": "https://www.fitsnews.com/2026/12/18/murdaugh-egg-juror-files-far-from-settled/",
+      "flag": null
+    },
+    {
       "ts": "2026-12-16T22:45:01.000Z",
       "outlet": "FITSNews",
       "headline": "Becky Hill Admits To 60 Ethics Violations",
@@ -692,17 +699,9 @@
       "headline": "Alex Murdaugh wants murder indictments dismissed, saying agent lied to grand jury",
       "url": "https://www.eastbaytimes.com/2026/11/13/alex-murdaugh-murder-indictments/",
       "flag": "verdict-watch"
-    },
-    {
-      "ts": "2026-11-13T10:37:00.000Z",
-      "outlet": "Boston Herald",
-      "headline": "Alex Murdaugh wants murder indictments dismissed, saying agent lied to grand jury",
-      "url": "https://www.bostonherald.com/2026/11/13/alex-murdaugh-murder-indictments/",
-      "flag": "verdict-watch"
     }
   ],
   "seen": [
-    "1sbum5p",
     "vp4ghn",
     "1eahpdt",
     "1jpo4oj",
@@ -1301,6 +1300,7 @@
     "1hjmllf",
     "18op850",
     "4z1dy3",
-    "fwwqeg"
+    "fwwqeg",
+    "1443npn"
   ]
 }

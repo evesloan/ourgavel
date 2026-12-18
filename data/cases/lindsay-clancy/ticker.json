@@ -15,6 +15,13 @@
       "flag": null
     },
     {
+      "ts": "2026-12-18T15:53:52.000Z",
+      "outlet": "NBC10 Boston",
+      "headline": "Lindsay Clancy's attorney questions treatment of crime scene, wants more evidence",
+      "url": "https://www.nbcboston.com/news/local/lindsay-clancy-update-crime-scene/4066189/",
+      "flag": null
+    },
+    {
       "ts": "2026-12-12T16:14:00.000Z",
       "outlet": "WCVB",
       "headline": "Lindsay Clancy defense asks for ex-husband’s phone records in new filing",
@@ -692,13 +699,6 @@
       "headline": "Woman who survived 2 lethal injections had expressed feeling of ‘kinship' with Lindsay Clancy",
       "url": "https://www.nbcboston.com/news/local/christa-gail-pike-expressed-kinship-with-lindsay-clancy-in-interview/4023953/",
       "flag": null
-    },
-    {
-      "ts": "2026-09-30T11:54:13.000Z",
-      "outlet": "Boston 25 News",
-      "headline": "Lindsay Clancy’s lawyer makes stunning new argument: Where’s the proof she did it?",
-      "url": "https://www.boston25news.com/news/local/lindsay-clancys-lawyer-makes-stunning-new-argument-wheres-proof-she-did-it/BU5UHJ5QENHWXDUAAWUDF5X6VU/",
-      "flag": null
     }
   ],
   "seen": [
@@ -1127,6 +1127,7 @@
     "4kutt4",
     "1lchzae",
     "1gvv44r",
-    "8ma8zb"
+    "8ma8zb",
+    "18g8hwg"
   ]
 }

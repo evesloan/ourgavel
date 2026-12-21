@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-21T00:28:41.831Z",
+  "updated": "2026-12-21T06:09:27.137Z",
   "published": [],
   "heldForReview": [],
   "refused": [
@@ -8,8 +8,40 @@
       "reason": "no results"
     },
     {
+      "title": "File:Las Vegas (Nevada, USA), The Strip -- 2012 -- 6139.jpg",
+      "reason": "matched deny token: casino"
+    },
+    {
+      "title": "File:Las Vegas (Nevada, USA), The Strip -- 2012 -- 6286.jpg",
+      "reason": "matched deny token: casino"
+    },
+    {
+      "title": "File:Las Vegas (Nevada, USA), The Strip -- 2012 -- 6215.jpg",
+      "reason": "matched deny token: casino"
+    },
+    {
+      "title": "File:Las Vegas (Nevada, USA), The Strip -- 2012 -- 6232.jpg",
+      "reason": "matched deny token: casino"
+    },
+    {
+      "title": "File:Las Vegas 2016.- Main Street Station.JPG",
+      "reason": "matched deny token: casino"
+    },
+    {
+      "title": "File:Downtown Grand Las Vegas, Las Vegas, Nevada.jpg",
+      "reason": "matched deny token: casino"
+    },
+    {
+      "title": "File:Stained glass inside Main Street Station casino and hotel in downtown Las Vegas (3).jpg",
+      "reason": "matched deny token: casino"
+    },
+    {
+      "title": "File:Letter box inside Main Street Station casino and hotel in downtown Las Vegas.jpg",
+      "reason": "matched deny token: casino"
+    },
+    {
       "query": "Downtown Las Vegas Nevada street",
-      "reason": "no results"
+      "reason": "nothing publishable: 8 file(s) verified, none cleared the gate"
     }
   ]
 }

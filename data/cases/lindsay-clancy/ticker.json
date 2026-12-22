@@ -1,6 +1,27 @@
 {
   "items": [
     {
+      "ts": "2026-12-22T22:41:53.000Z",
+      "outlet": "Court TV",
+      "headline": "Another Lindsay Clancy psychological exam would be ‘harassment of the most vile degree’: Defense",
+      "url": "https://www.courttv.com/news/another-lindsay-clancy-psychological-exam-would-be-harassment-of-the-most-vile-degree-defense/",
+      "flag": null
+    },
+    {
+      "ts": "2026-12-22T21:59:00.000Z",
+      "outlet": "WCVB",
+      "headline": "Lindsay Clancy's lawyers push back on another psychiatric exam",
+      "url": "https://www.wcvb.com/article/lindsay-clancy-defense-block-psychiatric-exam/74774580",
+      "flag": null
+    },
+    {
+      "ts": "2026-12-22T21:15:31.000Z",
+      "outlet": "Boston 25 News",
+      "headline": "Lindsay Clancy’s attorneys seek to block prosecutors from conducting another psychiatric examination",
+      "url": "https://www.boston25news.com/news/local/lindsay-clancys-attorneys-seek-block-prosecutors-conducting-another-psychiatric-examination/RSNDQV6V2FB4ZEQSESVAGTBMI4/",
+      "flag": null
+    },
+    {
       "ts": "2026-12-22T10:36:14.000Z",
       "outlet": "NBC10 Boston",
       "headline": "Commonwealth asks SJC to reject Lindsay Clancy's appeal to dismiss charges",
@@ -678,27 +699,6 @@
       "headline": "Judge denies Lindsay Clancy’s motion for required finding of not guilty in murder case",
       "url": "https://www.boston25news.com/news/local/judge-denies-lindsay-clancys-motion-required-finding-not-guilty-murder-case/SBD6XSIPOFCZDD4M7S6NHAR53E/",
       "flag": "verdict-watch"
-    },
-    {
-      "ts": "2026-10-01T20:07:00.000Z",
-      "outlet": "WCVB",
-      "headline": "Court denies Reddington motion to find Lindsay Clancy not guilty",
-      "url": "https://www.wcvb.com/article/motion-denied-lindsay-clancy-not-guilty/73983954",
-      "flag": "verdict-watch"
-    },
-    {
-      "ts": "2026-10-01T19:32:44.000Z",
-      "outlet": "Boston 25 News",
-      "headline": "Death row inmate Christa Pike mentioned Lindsay Clancy before botched execution attempt",
-      "url": "https://www.boston25news.com/news/local/death-row-inmate-christa-pike-mentioned-lindsay-clancy-before-botched-execution-attempt/KK2WXUVSRZDIRJCHGUOBEQ3CPI/",
-      "flag": null
-    },
-    {
-      "ts": "2026-10-01T16:08:08.000Z",
-      "outlet": "NBC10 Boston",
-      "headline": "Judge denies Lindsay Clancy's request to find her not guilty",
-      "url": "https://www.nbcboston.com/news/local/judge-denies-lindsay-clancy-request-find-not-guilty/4024362/",
-      "flag": "verdict-watch"
     }
   ],
   "seen": [
@@ -1129,6 +1129,9 @@
     "1gvv44r",
     "8ma8zb",
     "18g8hwg",
-    "xc1ot6"
+    "xc1ot6",
+    "ilkqfd",
+    "kioefm",
+    "v1h5jc"
   ]
 }

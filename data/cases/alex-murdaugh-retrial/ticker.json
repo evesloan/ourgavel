@@ -1,6 +1,13 @@
 {
   "items": [
     {
+      "ts": "2026-12-21T18:01:00.000Z",
+      "outlet": "FITSNews",
+      "headline": "Murdaugh Saga: Curtis Eddie Smith Has Died",
+      "url": "https://www.fitsnews.com/2026/12/21/murdaugh-saga-curtis-eddie-smith-has-died/",
+      "flag": null
+    },
+    {
       "ts": "2026-12-21T11:50:25.000Z",
       "outlet": "FITSNews",
       "headline": "Week in Review: Charleston Shooting, Logan Federico’s Law, Becky Hill Fallout",
@@ -692,17 +699,9 @@
       "headline": "Alex Murdaugh defense alleges false evidence presented to grand jury",
       "url": "https://www.msn.com/en-us/news/other/alex-murdaugh-defense-alleges-false-evidence-presented-to-grand-jury/ar-AA2hnFBb",
       "flag": null
-    },
-    {
-      "ts": "2026-11-13T10:39:00.000Z",
-      "outlet": "via MSN",
-      "headline": "Alex Murdaugh defense alleges false evidence presented to grand jury",
-      "url": "https://www.msn.com/en-us/news/other/alex-murdaugh-defense-alleges-false-evidence-presented-to-grand-jury/ar-AA2hnGQY",
-      "flag": null
     }
   ],
   "seen": [
-    "1crev2k",
     "r3hwb0",
     "1g9zccw",
     "157fbd",
@@ -1301,6 +1300,7 @@
     "1443npn",
     "svrjh8",
     "nff3g4",
-    "cax2t"
+    "cax2t",
+    "gr1oz1"
   ]
 }

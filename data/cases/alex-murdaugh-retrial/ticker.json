@@ -1,6 +1,27 @@
 {
   "items": [
     {
+      "ts": "2026-12-22T09:36:00.000Z",
+      "outlet": "via MSN",
+      "headline": "Curtis ‘Eddie’ Smith, charged in the 2021 roadside shooting of Alex Murdaugh, dies",
+      "url": "https://www.msn.com/en-us/news/other/curtis-eddie-smith-charged-in-the-2021-roadside-shooting-of-alex-murdaugh-dies/ar-AA2k8wBI",
+      "flag": null
+    },
+    {
+      "ts": "2026-12-22T09:05:35.000Z",
+      "outlet": "via MSN",
+      "headline": "Man at Center of Alex Murdaugh’s Bizarre Roadside Shooting Dies Just Months Before Murdaugh’s Murder Retrial",
+      "url": "https://www.msn.com/en-us/news/other/man-at-center-of-alex-murdaugh-s-bizarre-roadside-shooting-dies-just-months-before-murdaugh-s-murder-retrial/ar-AA2k8vnw",
+      "flag": null
+    },
+    {
+      "ts": "2026-12-22T08:05:32.000Z",
+      "outlet": "via MSN",
+      "headline": "Curtis Edward Smith, accused co-conspirator in Alex Murdaugh roadside shooting plot, dies",
+      "url": "https://www.msn.com/en-us/news/other/curtis-edward-smith-distant-cousin-of-alex-murdaugh-dies/ar-AA2k8pp7",
+      "flag": null
+    },
+    {
       "ts": "2026-12-21T19:41:24.000Z",
       "outlet": "via MSN",
       "headline": "Curtis Smith, alleged associate of Alex Murdaugh, passes away months before retrial",
@@ -678,33 +699,9 @@
       "headline": "Alex Murdaugh defense alleges false evidence presented to grand jury",
       "url": "https://www.msn.com/en-us/news/other/alex-murdaugh-defense-alleges-false-evidence-presented-to-grand-jury/ar-AA2hnAX7",
       "flag": null
-    },
-    {
-      "ts": "2026-11-13T11:33:44.000Z",
-      "outlet": "via MSN",
-      "headline": "Alex Murdaugh defense alleges false evidence presented to grand jury",
-      "url": "https://www.msn.com/en-us/news/other/alex-murdaugh-defense-alleges-false-evidence-presented-to-grand-jury/ar-AA2hniXA",
-      "flag": null
-    },
-    {
-      "ts": "2026-11-13T11:33:30.000Z",
-      "outlet": "via MSN",
-      "headline": "Alex Murdaugh defense alleges false evidence presented to grand jury",
-      "url": "https://www.msn.com/en-us/news/other/alex-murdaugh-defense-alleges-false-evidence-presented-to-grand-jury/ar-AA2hnKOK",
-      "flag": null
-    },
-    {
-      "ts": "2026-11-13T11:33:21.000Z",
-      "outlet": "via MSN",
-      "headline": "Alex Murdaugh defense alleges false evidence presented to grand jury",
-      "url": "https://www.msn.com/en-us/news/other/alex-murdaugh-defense-alleges-false-evidence-presented-to-grand-jury/ar-AA2hmYEX",
-      "flag": null
     }
   ],
   "seen": [
-    "1g9zccw",
-    "157fbd",
-    "1xpty7k",
     "ykpug1",
     "yii5zn",
     "1xdahue",
@@ -1301,6 +1298,9 @@
     "nff3g4",
     "cax2t",
     "gr1oz1",
-    "1gffzxm"
+    "1gffzxm",
+    "1gfhz9k",
+    "1gfhutc",
+    "1gfhzpj"
   ]
 }

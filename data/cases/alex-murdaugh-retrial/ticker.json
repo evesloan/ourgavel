@@ -1,6 +1,13 @@
 {
   "items": [
     {
+      "ts": "2026-12-21T19:41:24.000Z",
+      "outlet": "via MSN",
+      "headline": "Curtis Smith, alleged associate of Alex Murdaugh, passes away months before retrial",
+      "url": "https://www.msn.com/en-us/news/other/curtis-smith-alleged-associate-of-alex-murdaugh-passes-away-months-before-retrial/ar-AA2k5Shs",
+      "flag": null
+    },
+    {
       "ts": "2026-12-21T18:01:00.000Z",
       "outlet": "FITSNews",
       "headline": "Murdaugh Saga: Curtis Eddie Smith Has Died",
@@ -692,17 +699,9 @@
       "headline": "Alex Murdaugh defense alleges false evidence presented to grand jury",
       "url": "https://www.msn.com/en-us/news/other/alex-murdaugh-defense-alleges-false-evidence-presented-to-grand-jury/ar-AA2hmYEX",
       "flag": null
-    },
-    {
-      "ts": "2026-11-13T11:32:39.000Z",
-      "outlet": "via MSN",
-      "headline": "Alex Murdaugh defense alleges false evidence presented to grand jury",
-      "url": "https://www.msn.com/en-us/news/other/alex-murdaugh-defense-alleges-false-evidence-presented-to-grand-jury/ar-AA2hnFBb",
-      "flag": null
     }
   ],
   "seen": [
-    "r3hwb0",
     "1g9zccw",
     "157fbd",
     "1xpty7k",
@@ -1301,6 +1300,7 @@
     "svrjh8",
     "nff3g4",
     "cax2t",
-    "gr1oz1"
+    "gr1oz1",
+    "1gffzxm"
   ]
 }

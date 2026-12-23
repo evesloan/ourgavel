@@ -1,6 +1,20 @@
 {
   "items": [
     {
+      "ts": "2026-12-22T15:28:34.000Z",
+      "outlet": "via MSN",
+      "headline": "Curtis Edward Smith, connected to Alex Murdaugh investigations, dies at 66",
+      "url": "https://www.msn.com/en-us/news/other/curtis-edward-smith-connected-to-alex-murdaugh-investigations-dies-at-66/ar-AA2k9Rur",
+      "flag": null
+    },
+    {
+      "ts": "2026-12-22T14:42:00.000Z",
+      "outlet": "newser.com",
+      "headline": "Death of Key Figure in Case Is 'Huge Advantage' for Murdaugh",
+      "url": "https://www.newser.com/story/402137/death-of-key-figure-in-case-is-huge-advantage-for-murdaugh.html",
+      "flag": null
+    },
+    {
       "ts": "2026-12-22T13:12:00.000Z",
       "outlet": "via MSN",
       "headline": "Eddie Smith, linked to Alex Murdaugh roadside shooting, dies as double murder retrial nears",
@@ -685,25 +699,9 @@
       "headline": "Alex Murdaugh defense alleges false evidence presented to grand jury",
       "url": "https://www.msn.com/en-us/news/other/alex-murdaugh-defense-alleges-false-evidence-presented-to-grand-jury/ar-AA2hnZ2j",
       "flag": null
-    },
-    {
-      "ts": "2026-11-13T13:29:00.000Z",
-      "outlet": "wwaytv3.com",
-      "headline": "Judge hears Murdaugh defense request as case shifts toward retrial in seperate county",
-      "url": "https://www.wwaytv3.com/judge-hears-murdaugh-defense-request-as-case-shifts-toward-retrial-in-seperate-county/",
-      "flag": null
-    },
-    {
-      "ts": "2026-11-13T13:06:05.000Z",
-      "outlet": "via MSN",
-      "headline": "Live: Alex Murdaugh defense alleges false evidence presented to grand jury",
-      "url": "https://www.msn.com/en-us/news/other/live-alex-murdaugh-defense-alleges-false-evidence-presented-to-grand-jury/ar-AA2hoxTQ",
-      "flag": null
     }
   ],
   "seen": [
-    "14rt0gb",
-    "1lq5ju9",
     "1jc0y6",
     "ggo4jo",
     "12zwnqf",
@@ -1301,6 +1299,8 @@
     "1gfhzpj",
     "1gfh922",
     "adp05c",
-    "byj8b9"
+    "byj8b9",
+    "1gfijg7",
+    "6eeyvs"
   ]
 }

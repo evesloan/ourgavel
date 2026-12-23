@@ -1,6 +1,27 @@
 {
   "items": [
     {
+      "ts": "2026-12-23T07:14:00.000Z",
+      "outlet": "FITSNews",
+      "headline": "Murdaugh Retrial: What Eddie Smith Took To His Grave",
+      "url": "https://www.fitsnews.com/2026/12/23/murdaugh-retrial-eddie-smith-secrets/",
+      "flag": null
+    },
+    {
+      "ts": "2026-12-23T07:04:49.000Z",
+      "outlet": "via MSN",
+      "headline": "Alex Murdaugh's alleged accomplice in $10 million life insurance scheme dies at 66 just months before murder retrial",
+      "url": "https://www.msn.com/en-us/news/other/alex-murdaughs-alleged-accomplice-in-10-million-life-insurance-scheme-dies-at-66-just-months-before-murder-retrial/ar-AA2kd0MP",
+      "flag": null
+    },
+    {
+      "ts": "2026-12-23T06:41:09.000Z",
+      "outlet": "via MSN",
+      "headline": "New twist in Alex Murdaugh case ahead of retrial",
+      "url": "https://www.msn.com/en-us/news/other/new-twist-in-alex-murdaugh-case-ahead-of-retrial/vi-AA2kditT",
+      "flag": null
+    },
+    {
       "ts": "2026-12-22T15:28:34.000Z",
       "outlet": "via MSN",
       "headline": "Curtis Edward Smith, connected to Alex Murdaugh investigations, dies at 66",
@@ -57,13 +78,6 @@
       "flag": null
     },
     {
-      "ts": "2026-12-21T19:41:24.000Z",
-      "outlet": "via MSN",
-      "headline": "Curtis Smith, alleged associate of Alex Murdaugh, passes away months before retrial",
-      "url": "https://www.msn.com/en-us/news/other/curtis-smith-alleged-associate-of-alex-murdaugh-passes-away-months-before-retrial/ar-AA2k5Shs",
-      "flag": null
-    },
-    {
       "ts": "2026-12-21T18:01:00.000Z",
       "outlet": "FITSNews",
       "headline": "Murdaugh Saga: Curtis Eddie Smith Has Died",
@@ -75,6 +89,13 @@
       "outlet": "FITSNews",
       "headline": "Week in Review: Charleston Shooting, Logan Federico’s Law, Becky Hill Fallout",
       "url": "https://www.fitsnews.com/2026/12/21/week-in-review-charleston-shooting-logan-federicos-law-becky-hill-fallout/",
+      "flag": null
+    },
+    {
+      "ts": "2026-12-20T23:47:00.000Z",
+      "outlet": "wpde.com",
+      "headline": "Curtis Smith, alleged associate of Alex Murdaugh, passes away months before retrial",
+      "url": "https://wpde.com/news/local/curtis-smith-alleged-associate-of-alex-murdaugh-passes-away-months-before-retrial",
       "flag": null
     },
     {
@@ -678,34 +699,9 @@
       "headline": "Deep Dive: Murdaugh Murders Retrial Ep. 5",
       "url": "https://www.live5news.com/2026/11/14/deep-dive-murdaugh-murders-retrial-ep-5/",
       "flag": null
-    },
-    {
-      "ts": "2026-11-13T15:34:00.000Z",
-      "outlet": "abccolumbia.com",
-      "headline": "Alex Murdaugh wants murder indictments dismissed",
-      "url": "https://www.abccolumbia.com/2026/11/13/alex-murdaugh-wants-murder-indictments-dismissed/",
-      "flag": "verdict-watch"
-    },
-    {
-      "ts": "2026-11-13T14:55:13.000Z",
-      "outlet": "FITSNews",
-      "headline": "LIVE FEED: Murdaugh Defense Asks Judge To Toss Murder Indictments",
-      "url": "https://www.fitsnews.com/2026/11/13/murdaugh-live-feed-dismiss-indictments/",
-      "flag": "verdict-watch"
-    },
-    {
-      "ts": "2026-11-13T13:46:02.000Z",
-      "outlet": "via MSN",
-      "headline": "Alex Murdaugh defense alleges false evidence presented to grand jury",
-      "url": "https://www.msn.com/en-us/news/other/alex-murdaugh-defense-alleges-false-evidence-presented-to-grand-jury/ar-AA2hnZ2j",
-      "flag": null
     }
   ],
   "seen": [
-    "1jc0y6",
-    "ggo4jo",
-    "12zwnqf",
-    "1g9ynfx",
     "1g9yub7",
     "1g9zfvh",
     "1gazpv2",
@@ -1301,6 +1297,10 @@
     "adp05c",
     "byj8b9",
     "1gfijg7",
-    "6eeyvs"
+    "6eeyvs",
+    "lmcro5",
+    "1gg8mr4",
+    "1c4x8x7",
+    "1kyho4u"
   ]
 }

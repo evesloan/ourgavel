@@ -1,6 +1,13 @@
 {
   "items": [
     {
+      "ts": "2026-12-24T10:20:15.000Z",
+      "outlet": "NBC10 Boston",
+      "headline": "Prosecutors seek to ban livestreams, sequester jurors in Lindsay Clancy retrial",
+      "url": "https://www.nbcboston.com/news/local/prosecutors-seek-to-ban-livestreams-sequestor-jurors-in-lindsay-clancy-retrial/4068278/",
+      "flag": null
+    },
+    {
       "ts": "2026-12-23T22:39:16.000Z",
       "outlet": "Court TV",
       "headline": "Lindsay Clancy prosecutors want to ban media from livestreaming, recording second trial to prevent ‘circus-like atmosphere’",
@@ -692,13 +699,6 @@
       "headline": "Lindsay Clancy seeks evidentiary hearing over juror influence, double jeopardy claims",
       "url": "https://www.boston25news.com/news/local/lindsay-clancy-seeks-evidentiary-hearing-over-juror-influence-double-jeopardy-claims/GZEHWKK2AREF5CCNNGUHPPNVWE/",
       "flag": null
-    },
-    {
-      "ts": "2026-10-05T17:53:14.000Z",
-      "outlet": "Court TV",
-      "headline": "Hospital responds to Lindsay Clancy’s malpractice lawsuit",
-      "url": "https://www.courttv.com/news/hospital-responds-to-lindsay-clancys-malpractice-lawsuit/",
-      "flag": null
     }
   ],
   "seen": [
@@ -1135,6 +1135,7 @@
     "v1h5jc",
     "gsebj6",
     "jdn842",
-    "to0x3d"
+    "to0x3d",
+    "zikpr0"
   ]
 }

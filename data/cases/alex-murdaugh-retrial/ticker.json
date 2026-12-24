@@ -11,6 +11,13 @@
       "ts": "2026-12-23T07:04:49.000Z",
       "outlet": "via MSN",
       "headline": "Alex Murdaugh's alleged accomplice in $10 million life insurance scheme dies at 66 just months before murder retrial",
+      "url": "https://www.msn.com/en-ca/news/other/alex-murdaugh-s-alleged-accomplice-in-10-million-life-insurance-scheme-dies-at-66-just-months-before-murder-retrial/ar-AA2kbMmb",
+      "flag": null
+    },
+    {
+      "ts": "2026-12-23T07:04:49.000Z",
+      "outlet": "via MSN",
+      "headline": "Alex Murdaugh's alleged accomplice in $10 million life insurance scheme dies at 66 just months before murder retrial",
       "url": "https://www.msn.com/en-us/news/other/alex-murdaughs-alleged-accomplice-in-10-million-life-insurance-scheme-dies-at-66-just-months-before-murder-retrial/ar-AA2kd0MP",
       "flag": null
     },
@@ -692,17 +699,9 @@
       "headline": "Murdaugh asks judge to toss murder indictments, saying grand jury heard false blood evidence",
       "url": "https://www.wltx.com/article/news/special-reports/alex-murdaugh/judge-rule-murdaugh-bid-toss-indictments-grand-jury-testimony/101-75f3b709-9308-4548-a352-2c2487e09475",
       "flag": "verdict-watch"
-    },
-    {
-      "ts": "2026-11-13T16:50:17.000Z",
-      "outlet": "via MSN",
-      "headline": "Live: Alex Murdaugh defense alleges false evidence presented to grand jury",
-      "url": "https://www.msn.com/en-us/news/other/live-alex-murdaugh-defense-alleges-false-evidence-presented-to-grand-jury/ar-AA2hppCO",
-      "flag": null
     }
   ],
   "seen": [
-    "1g9zfvh",
     "1gazpv2",
     "1g9z97w",
     "zcvf0c",
@@ -1301,6 +1300,7 @@
     "1gg8mr4",
     "1c4x8x7",
     "1kyho4u",
-    "19d7pp8"
+    "19d7pp8",
+    "1gg8m01"
   ]
 }

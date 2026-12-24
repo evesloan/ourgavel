@@ -1,6 +1,13 @@
 {
   "items": [
     {
+      "ts": "2026-12-24T17:03:51.000Z",
+      "outlet": "News 3 Las Vegas",
+      "headline": "New lawyer appointed to represent Duane Davis after attorney's death",
+      "url": "https://news3lv.com/news/local/new-lawyer-appointed-representing-duane-davis-michael-sanft-attorney-death-tupac-shakur-murder-trial-las-vegas-nevada-supreme-court-appeal",
+      "flag": null
+    },
+    {
       "ts": "2026-12-24T00:29:46.000Z",
       "outlet": "FOX5 Las Vegas",
       "headline": "New attorney appointed in Keffe D appeal after defense lawyer’s death",
@@ -692,13 +699,6 @@
       "headline": "Lottery system seating set for Tupac murder trial public attendance",
       "url": "https://www.8newsnow.com/news/tupac-murder-trial/lottery-system-set-for-tupac-murder-trial-public-attendance-seating/",
       "flag": null
-    },
-    {
-      "ts": "2026-08-04T19:12:45.000Z",
-      "outlet": "8 News Now",
-      "headline": "Tupac Shakur murder trial in Las Vegas moves ahead, set for Aug. 10",
-      "url": "https://www.8newsnow.com/news/tupac-murder-trial/tupac-shakur-murder-trial-in-las-vegas-moves-ahead-set-for-aug-10/",
-      "flag": null
     }
   ],
   "seen": [
@@ -827,6 +827,7 @@
     "1v28a6v",
     "1mvjh86",
     "19d4jkm",
-    "qlyjog"
+    "qlyjog",
+    "10d40zi"
   ]
 }

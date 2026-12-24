@@ -64,6 +64,13 @@
       "flag": null
     },
     {
+      "ts": "2026-12-22T11:05:00.000Z",
+      "outlet": "wfxb.com",
+      "headline": "Curtis Smith Dies Just Months Before Alex Murdaugh’s Retrial",
+      "url": "https://www.wfxb.com/2026/12/22/4645477/",
+      "flag": null
+    },
+    {
       "ts": "2026-12-22T10:49:00.000Z",
       "outlet": "dailymail.com",
       "headline": "Alex Murdaugh’s cousin who was embroiled in his botched suicide plot dies just months before disgraced legal heir’s double murder retrial",
@@ -85,10 +92,10 @@
       "flag": null
     },
     {
-      "ts": "2026-12-22T08:05:32.000Z",
-      "outlet": "via MSN",
+      "ts": "2026-12-22T02:17:00.000Z",
+      "outlet": "The Post and Courier",
       "headline": "Curtis Edward Smith, accused co-conspirator in Alex Murdaugh roadside shooting plot, dies",
-      "url": "https://www.msn.com/en-us/news/other/curtis-edward-smith-distant-cousin-of-alex-murdaugh-dies/ar-AA2k8pp7",
+      "url": "https://www.postandcourier.com/murdaugh-updates/curtis-eddie-smith-died-alex-murdaugh/article_55e97ab6-fa2b-4601-a4c1-c1c94267b12e.html",
       "flag": null
     },
     {
@@ -692,18 +699,9 @@
       "headline": "Alex Murdaugh defense team seeks dismal in recent hearing",
       "url": "https://www.msn.com/en-us/news/other/alex-murdaugh-defense-team-seeks-dismal-in-recent-hearing/ar-AA2hoH7O",
       "flag": null
-    },
-    {
-      "ts": "2026-11-13T18:50:42.000Z",
-      "outlet": "WLTX News19",
-      "headline": "Murdaugh asks judge to toss murder indictments, saying grand jury heard false blood evidence",
-      "url": "https://www.wltx.com/article/news/special-reports/alex-murdaugh/judge-rule-murdaugh-bid-toss-indictments-grand-jury-testimony/101-75f3b709-9308-4548-a352-2c2487e09475",
-      "flag": "verdict-watch"
     }
   ],
   "seen": [
-    "1gazpv2",
-    "1g9z97w",
     "zcvf0c",
     "19dojtz",
     "1g9wkkw",
@@ -1301,6 +1299,8 @@
     "1c4x8x7",
     "1kyho4u",
     "19d7pp8",
-    "1gg8m01"
+    "1gg8m01",
+    "pknl7q",
+    "1r7k9kg"
   ]
 }

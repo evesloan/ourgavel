@@ -1,6 +1,27 @@
 {
   "items": [
     {
+      "ts": "2026-12-23T22:39:16.000Z",
+      "outlet": "Court TV",
+      "headline": "Lindsay Clancy prosecutors want to ban media from livestreaming, recording second trial to prevent ‘circus-like atmosphere’",
+      "url": "https://www.courttv.com/news/lindsay-clancy-prosecutors-want-to-ban-media-from-livestreaming-recording-second-trial-to-prevent-circus-like-atmosphere/",
+      "flag": null
+    },
+    {
+      "ts": "2026-12-23T22:27:00.000Z",
+      "outlet": "WCVB",
+      "headline": "Prosecutors ask for jury sequestration ahead of Clancy retrial",
+      "url": "https://www.wcvb.com/article/clancy-retrial-jury-sequestration-cameras/74784920",
+      "flag": null
+    },
+    {
+      "ts": "2026-12-23T22:25:51.000Z",
+      "outlet": "Boston 25 News",
+      "headline": "Prosecutors seek stricter security measures, sequester jury ahead of Lindsay Clancy retrial",
+      "url": "https://www.boston25news.com/news/local/prosecutors-seek-stricter-security-measures-sequester-jury-ahead-lindsay-clancy-retrial/YT75YJKQ5BBLROBASAIDGK7Q2U/",
+      "flag": null
+    },
+    {
       "ts": "2026-12-22T22:41:53.000Z",
       "outlet": "Court TV",
       "headline": "Another Lindsay Clancy psychological exam would be ‘harassment of the most vile degree’: Defense",
@@ -678,27 +699,6 @@
       "headline": "Hospital responds to Lindsay Clancy’s malpractice lawsuit",
       "url": "https://www.courttv.com/news/hospital-responds-to-lindsay-clancys-malpractice-lawsuit/",
       "flag": null
-    },
-    {
-      "ts": "2026-10-04T03:00:05.000Z",
-      "outlet": "Boston 25 News",
-      "headline": "Hundreds gather in Duxbury to raise awareness for perinatal mental health support",
-      "url": "https://www.boston25news.com/news/local/hundreds-gather-duxbury-raise-awareness-perinatal-mental-health-support/FBMUSFROWJCJBDCLSTDWP3LIHA/",
-      "flag": null
-    },
-    {
-      "ts": "2026-10-01T20:52:43.000Z",
-      "outlet": "Boston.com",
-      "headline": "Judge denies defense motion asking Lindsay Clancy be found not guilty due to a lack of evidence",
-      "url": "https://www.boston.com/news/crime/2026/10/01/judge-denies-defense-motion-asking-lindsay-clancy-be-found-not-guilty-due-to-a-lack-of-evidence/",
-      "flag": "verdict-watch"
-    },
-    {
-      "ts": "2026-10-01T20:14:49.000Z",
-      "outlet": "Boston 25 News",
-      "headline": "Judge denies Lindsay Clancy’s motion for required finding of not guilty in murder case",
-      "url": "https://www.boston25news.com/news/local/judge-denies-lindsay-clancys-motion-required-finding-not-guilty-murder-case/SBD6XSIPOFCZDD4M7S6NHAR53E/",
-      "flag": "verdict-watch"
     }
   ],
   "seen": [
@@ -1132,6 +1132,9 @@
     "xc1ot6",
     "ilkqfd",
     "kioefm",
-    "v1h5jc"
+    "v1h5jc",
+    "gsebj6",
+    "jdn842",
+    "to0x3d"
   ]
 }

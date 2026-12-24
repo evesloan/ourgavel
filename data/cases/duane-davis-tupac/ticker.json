@@ -1,6 +1,13 @@
 {
   "items": [
     {
+      "ts": "2026-12-24T00:29:46.000Z",
+      "outlet": "FOX5 Las Vegas",
+      "headline": "New attorney appointed in Keffe D appeal after defense lawyer’s death",
+      "url": "https://www.fox5vegas.com/2026/12/24/new-attorney-appointed-keffe-d-appeal-after-defense-lawyers-death/",
+      "flag": null
+    },
+    {
       "ts": "2026-12-08T05:12:53.000Z",
       "outlet": "FOX5 Las Vegas",
       "headline": "Body camera video shows police response after Tupac murder trial defense attorney was found dead",
@@ -692,13 +699,6 @@
       "headline": "Tupac Shakur murder trial in Las Vegas moves ahead, set for Aug. 10",
       "url": "https://www.8newsnow.com/news/tupac-murder-trial/tupac-shakur-murder-trial-in-las-vegas-moves-ahead-set-for-aug-10/",
       "flag": null
-    },
-    {
-      "ts": "2026-08-03T23:46:31.000Z",
-      "outlet": "8 News Now",
-      "headline": "EXCLUSIVE: ‘Nothing to do with nobody's murder’: Keffe D says he didn't kill Tupac or Biggie, but knows who did",
-      "url": "https://www.8newsnow.com/news/tupac-murder-trial/keffe-d-says-he-didnt-kill-tupac-or-biggie-but-knows-who-did/",
-      "flag": null
     }
   ],
   "seen": [
@@ -826,6 +826,7 @@
     "69wcdu",
     "1v28a6v",
     "1mvjh86",
-    "19d4jkm"
+    "19d4jkm",
+    "qlyjog"
   ]
 }

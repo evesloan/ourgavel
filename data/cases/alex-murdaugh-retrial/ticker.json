@@ -1,6 +1,13 @@
 {
   "items": [
     {
+      "ts": "2026-12-23T16:00:00.000Z",
+      "outlet": "soapoperaspy.com",
+      "headline": "Alex Murdaugh Potential Witness Dies Months Before Murder Retrial",
+      "url": "https://www.soapoperaspy.com/2026/alex-murdaugh-potential-witness-dies-months-before-murder-retrial/",
+      "flag": null
+    },
+    {
       "ts": "2026-12-23T07:14:00.000Z",
       "outlet": "FITSNews",
       "headline": "Murdaugh Retrial: What Eddie Smith Took To His Grave",
@@ -464,6 +471,13 @@
     },
     {
       "ts": "2026-11-20T13:36:00.000Z",
+      "outlet": "6abc.com",
+      "headline": "Judge denies Alex Murdaugh's bid to dismiss murder charges",
+      "url": "https://6abc.com/story/judge-denies-alex-murdaughs-bid-dismiss-murder-charges/20060596/",
+      "flag": "verdict-watch"
+    },
+    {
+      "ts": "2026-11-20T13:36:00.000Z",
       "outlet": "abc7news.com",
       "headline": "Judge denies Alex Murdaugh's bid to dismiss murder charges",
       "url": "https://abc7news.com/story/judge-denies-alex-murdaughs-bid-dismiss-murder-charges/20060596/",
@@ -685,25 +699,9 @@
       "headline": "Murdaugh asks judge to toss murder indictment over disputed blood evidence presented to grand jury",
       "url": "https://www.wltx.com/article/news/special-reports/alex-murdaugh/murdaugh-judge-toss-murder-indictment-disputed-blood-evidence-presented-grand-jury/101-26a4c015-bae2-4665-8c51-ce35760bc3da",
       "flag": "verdict-watch"
-    },
-    {
-      "ts": "2026-11-13T21:00:00.000Z",
-      "outlet": "The State",
-      "headline": "Alex Murdaugh's defense asked a judge to toss his murder indictment. What to know",
-      "url": "https://www.thestate.com/news/local/crime/article318068152.html",
-      "flag": "verdict-watch"
-    },
-    {
-      "ts": "2026-11-13T19:47:00.000Z",
-      "outlet": "via MSN",
-      "headline": "Alex Murdaugh defense team seeks dismal in recent hearing",
-      "url": "https://www.msn.com/en-us/news/other/alex-murdaugh-defense-team-seeks-dismal-in-recent-hearing/ar-AA2hoH7O",
-      "flag": null
     }
   ],
   "seen": [
-    "zcvf0c",
-    "19dojtz",
     "1g9wkkw",
     "1oww7bo",
     "1fp5o4d",
@@ -1301,6 +1299,8 @@
     "19d7pp8",
     "1gg8m01",
     "pknl7q",
-    "1r7k9kg"
+    "1r7k9kg",
+    "11d689g",
+    "165gvjo"
   ]
 }

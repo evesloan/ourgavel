@@ -211,6 +211,13 @@
       "flag": "verdict-watch"
     },
     {
+      "ts": "2026-09-11T19:01:00.000Z",
+      "outlet": "via MSN",
+      "headline": "Lil Durk trial: Kanye West, Drake, and more react to rapper's not guilty verdict",
+      "url": "https://www.msn.com/en-us/news/other/lil-durk-trial-kanye-west-drake-and-more-react-to-rapper-s-not-guilty-verdict/ar-AA2c3Huo",
+      "flag": "verdict-watch"
+    },
+    {
       "ts": "2026-09-11T18:21:00.000Z",
       "outlet": "hindustantimes.com",
       "headline": "Who is Brian Steel? Net worth, fees, salary of Lil Durk’s lawyer after rapper’s acquittal in murder-for-hire case",
@@ -692,13 +699,6 @@
       "headline": "Lil Durk Trial: Two Cooperators Link Rapper To Quando Rondo Plot",
       "url": "https://allhiphop.com/news/lil-durk-trial-two-cooperators-link-rapper-to-quando-rondo-plot/",
       "flag": null
-    },
-    {
-      "ts": "2026-09-01T15:45:22.000Z",
-      "outlet": "via MSN",
-      "headline": "Lil Durk trial: Flacka testifies he was never paid for role in alleged Quando Rondo hit",
-      "url": "https://www.msn.com/en-us/news/other/lil-durk-trial-flacka-testifies-he-was-never-paid-for-role-in-alleged-quando-rondo-hit/ar-AA2bnuc3",
-      "flag": null
     }
   ],
   "seen": [
@@ -940,6 +940,7 @@
     "1gfq7mc",
     "1gg39zl",
     "k314x0",
-    "1523ey7"
+    "1523ey7",
+    "1gb05d4"
   ]
 }

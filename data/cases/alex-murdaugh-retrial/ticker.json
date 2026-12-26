@@ -18,6 +18,13 @@
       "ts": "2026-12-23T07:04:49.000Z",
       "outlet": "via MSN",
       "headline": "Alex Murdaugh's alleged accomplice in $10 million life insurance scheme dies at 66 just months before murder retrial",
+      "url": "https://www.msn.com/en-au/news/other/alex-murdaughs-alleged-accomplice-in-10-million-life-insurance-scheme-dies-at-66-just-months-before-murder-retrial/ar-AA2kcW41",
+      "flag": null
+    },
+    {
+      "ts": "2026-12-23T07:04:49.000Z",
+      "outlet": "via MSN",
+      "headline": "Alex Murdaugh's alleged accomplice in $10 million life insurance scheme dies at 66 just months before murder retrial",
       "url": "https://www.msn.com/en-ca/news/other/alex-murdaugh-s-alleged-accomplice-in-10-million-life-insurance-scheme-dies-at-66-just-months-before-murder-retrial/ar-AA2kbMmb",
       "flag": null
     },
@@ -692,17 +699,9 @@
       "headline": "Did a South Carolina investigator’s false testimony taint the Alex Murdaugh murder charges?",
       "url": "https://www.msn.com/en-us/news/other/did-a-south-carolina-investigator-s-false-testimony-taint-the-alex-murdaugh-murder-charges/ar-AA2hqTFE",
       "flag": null
-    },
-    {
-      "ts": "2026-11-14T04:32:00.000Z",
-      "outlet": "tag24.com",
-      "headline": "Alex Murdaugh awaits ruling on motion to dismiss murder charges ahead of retrial",
-      "url": "https://www.tag24.com/en/justice/murder/judge-weighs-tossing-alex-murdaugh-s-murder-indictments-before-april-2027-retrial-3549394",
-      "flag": "verdict-watch"
     }
   ],
   "seen": [
-    "1oww7bo",
     "1fp5o4d",
     "1g9ygbl",
     "1p7l81q",
@@ -1301,6 +1300,7 @@
     "1r7k9kg",
     "11d689g",
     "165gvjo",
-    "1wocp56"
+    "1wocp56",
+    "1gg9f02"
   ]
 }

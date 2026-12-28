@@ -1,6 +1,27 @@
 {
   "items": [
     {
+      "ts": "2026-12-28T17:40:00.000Z",
+      "outlet": "WCVB",
+      "headline": "Clancy lawyer pushes back on camera restrictions in retrial",
+      "url": "https://www.wcvb.com/article/lindsay-clancys-lawyer-pushes-back-on-camera-restrictions-in-retrial/74804630",
+      "flag": null
+    },
+    {
+      "ts": "2026-12-28T16:30:45.000Z",
+      "outlet": "Court TV",
+      "headline": "Lindsay Clancy’s defense fires back at attempts to remove cameras from retrial: ‘The best answer to a false video is a real one’",
+      "url": "https://www.courttv.com/news/lindsay-clancys-defense-fires-back-at-attempts-to-remove-cameras-from-retrial-the-best-answer-to-a-false-video-is-a-real-one/",
+      "flag": null
+    },
+    {
+      "ts": "2026-12-28T16:24:53.000Z",
+      "outlet": "Boston 25 News",
+      "headline": "New Lindsay Clancy court filings reveal battle over cameras, jurors, courtroom supporters",
+      "url": "https://www.boston25news.com/news/local/new-lindsay-clancy-court-filings-reveal-battle-over-cameras-jurors-courtroom-supporters/BJVJDMCX3JGJNKJKH2YWUA6F2Y/",
+      "flag": null
+    },
+    {
       "ts": "2026-12-24T10:20:15.000Z",
       "outlet": "NBC10 Boston",
       "headline": "Prosecutors seek to ban livestreams, sequester jurors in Lindsay Clancy retrial",
@@ -678,27 +699,6 @@
       "headline": "Lindsay Clancy holdout juror speaks out. Here's what he revealed",
       "url": "https://www.nbcboston.com/news/local/michael-desronvil-interview-lindsay-clancy-holdout-juror-speaks-to-fox-news/4031456/",
       "flag": null
-    },
-    {
-      "ts": "2026-10-15T02:33:00.000Z",
-      "outlet": "WCVB",
-      "headline": "Holdout juror breaks silence on Lindsay Clancy mistrial in new TV interview",
-      "url": "https://www.wcvb.com/article/holdout-juror-lindsay-clancy-interview/74138960",
-      "flag": "verdict-watch"
-    },
-    {
-      "ts": "2026-10-15T01:17:18.000Z",
-      "outlet": "Boston 25 News",
-      "headline": "Lone holdout juror in Lindsay Clancy murder trial speaks out on decision to vote guilty",
-      "url": "https://www.boston25news.com/news/local/lone-holdout-juror-lindsay-clancy-murder-trial-speaks-out-decision-vote-guilty/525OYD4ZH5HTBOGWWT6WR7MPRY/",
-      "flag": "verdict-watch"
-    },
-    {
-      "ts": "2026-10-09T14:57:07.000Z",
-      "outlet": "Boston 25 News",
-      "headline": "Lindsay Clancy seeks evidentiary hearing over juror influence, double jeopardy claims",
-      "url": "https://www.boston25news.com/news/local/lindsay-clancy-seeks-evidentiary-hearing-over-juror-influence-double-jeopardy-claims/GZEHWKK2AREF5CCNNGUHPPNVWE/",
-      "flag": null
     }
   ],
   "seen": [
@@ -1136,6 +1136,9 @@
     "gsebj6",
     "jdn842",
     "to0x3d",
-    "zikpr0"
+    "zikpr0",
+    "1ccoz0g",
+    "1b7pgjb",
+    "wnd9u6"
   ]
 }

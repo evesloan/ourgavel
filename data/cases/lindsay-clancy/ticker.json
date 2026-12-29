@@ -1,6 +1,20 @@
 {
   "items": [
     {
+      "ts": "2026-12-29T21:40:44.000Z",
+      "outlet": "Court TV",
+      "headline": "‘Who decided what would not be done?’: Lindsay Clancy’s defense demands police records",
+      "url": "https://www.courttv.com/news/who-decided-what-would-not-be-done-lindsay-clancys-defense-demands-police-records/",
+      "flag": null
+    },
+    {
+      "ts": "2026-12-29T21:01:07.000Z",
+      "outlet": "Boston 25 News",
+      "headline": "Lindsay Clancy’s defense files motion for police records ahead of Wednesday’s status conference",
+      "url": "https://www.boston25news.com/news/local/lindsay-clancys-defense-files-motion-police-records-ahead-wednesdays-status-conference/4JP3MGFSXVHBDOXEE5SEPPIWWY/",
+      "flag": null
+    },
+    {
       "ts": "2026-12-28T22:36:52.000Z",
       "outlet": "Boston.com",
       "headline": "Lindsay Clancy prosecutors ask to block retrial livestream, keep spectators from showing support",
@@ -685,20 +699,6 @@
       "headline": "Judge denies Clancy's request for hearing about holdout juror",
       "url": "https://www.wcvb.com/article/judge-denies-clancy-request-hearing-holdout-juror/74208923",
       "flag": null
-    },
-    {
-      "ts": "2026-10-21T20:13:37.000Z",
-      "outlet": "Boston 25 News",
-      "headline": "Judge denies Lindsay Clancy’s bid to further investigate holdout juror",
-      "url": "https://www.boston25news.com/news/local/judge-denies-lindsay-clancys-bid-further-investigate-holdout-juror/6LVQLJ63MZG4LJYYALT6265NJE/",
-      "flag": null
-    },
-    {
-      "ts": "2026-10-15T15:10:05.000Z",
-      "outlet": "Boston.com",
-      "headline": "The holdout juror in Lindsay Clancy’s trial was interviewed on Fox News. Here’s what he said.",
-      "url": "https://www.boston.com/news/crime/2026/10/15/michael-desronvil-lindsay-clancy-juror-fox-news-interview/",
-      "flag": null
     }
   ],
   "seen": [
@@ -1140,6 +1140,8 @@
     "1ccoz0g",
     "1b7pgjb",
     "wnd9u6",
-    "1i8a3t5"
+    "1i8a3t5",
+    "ttuavq",
+    "kgtq4v"
   ]
 }

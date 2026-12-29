@@ -1,6 +1,13 @@
 {
   "items": [
     {
+      "ts": "2026-12-28T22:36:52.000Z",
+      "outlet": "Boston.com",
+      "headline": "Lindsay Clancy prosecutors ask to block retrial livestream, keep spectators from showing support",
+      "url": "https://www.boston.com/news/crime/2026/12/28/lindsay-clancy-prosecutors-livestream-motion/",
+      "flag": null
+    },
+    {
       "ts": "2026-12-28T17:40:00.000Z",
       "outlet": "WCVB",
       "headline": "Clancy lawyer pushes back on camera restrictions in retrial",
@@ -692,13 +699,6 @@
       "headline": "The holdout juror in Lindsay Clancy’s trial was interviewed on Fox News. Here’s what he said.",
       "url": "https://www.boston.com/news/crime/2026/10/15/michael-desronvil-lindsay-clancy-juror-fox-news-interview/",
       "flag": null
-    },
-    {
-      "ts": "2026-10-15T08:41:56.000Z",
-      "outlet": "NBC10 Boston",
-      "headline": "Lindsay Clancy holdout juror speaks out. Here's what he revealed",
-      "url": "https://www.nbcboston.com/news/local/michael-desronvil-interview-lindsay-clancy-holdout-juror-speaks-to-fox-news/4031456/",
-      "flag": null
     }
   ],
   "seen": [
@@ -1139,6 +1139,7 @@
     "zikpr0",
     "1ccoz0g",
     "1b7pgjb",
-    "wnd9u6"
+    "wnd9u6",
+    "1i8a3t5"
   ]
 }

@@ -1,6 +1,13 @@
 {
   "items": [
     {
+      "ts": "2026-12-30T10:38:00.000Z",
+      "outlet": "WCVB",
+      "headline": "Lindsay Clancy's defense seeks phone records, police documents ahead of retrial",
+      "url": "https://www.wcvb.com/article/lindsay-clancy-plymouth-hearing-retrial-motions/74816121",
+      "flag": null
+    },
+    {
       "ts": "2026-12-29T21:40:44.000Z",
       "outlet": "Court TV",
       "headline": "‘Who decided what would not be done?’: Lindsay Clancy’s defense demands police records",
@@ -692,13 +699,6 @@
       "headline": "Judge refuses to hold evidentiary hearing into issues with holdout juror in Lindsay Clancy’s trial",
       "url": "https://www.courttv.com/news/judge-refuses-to-hold-evidentiary-hearing-into-issues-with-holdout-juror-in-lindsay-clancys-trial/",
       "flag": null
-    },
-    {
-      "ts": "2026-10-21T20:51:00.000Z",
-      "outlet": "WCVB",
-      "headline": "Judge denies Clancy's request for hearing about holdout juror",
-      "url": "https://www.wcvb.com/article/judge-denies-clancy-request-hearing-holdout-juror/74208923",
-      "flag": null
     }
   ],
   "seen": [
@@ -1142,6 +1142,7 @@
     "wnd9u6",
     "1i8a3t5",
     "ttuavq",
-    "kgtq4v"
+    "kgtq4v",
+    "j76o8p"
   ]
 }

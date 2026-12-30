@@ -1,6 +1,20 @@
 {
   "items": [
     {
+      "ts": "2026-12-30T22:10:25.000Z",
+      "outlet": "Court TV",
+      "headline": "Mom ‘very invested’ in Lindsay Clancy trial seeks bond release, saying jail left her ‘depressed and flat in affect’ after son’s death",
+      "url": "https://www.courttv.com/news/mom-very-invested-in-lindsay-clancy-trial-seeks-bond-release-saying-jail-left-her-depressed-and-flat-in-affect-after-sons-death/",
+      "flag": null
+    },
+    {
+      "ts": "2026-12-30T18:50:47.000Z",
+      "outlet": "Court TV",
+      "headline": "Judge blocks ‘borderline abusive’ attempt to have doctors re-interview Lindsay Clancy",
+      "url": "https://www.courttv.com/news/judge-blocks-borderline-abusive-attempt-to-have-doctors-re-interview-lindsay-clancy/",
+      "flag": null
+    },
+    {
       "ts": "2026-12-30T17:45:36.000Z",
       "outlet": "Boston 25 News",
       "headline": "Judge rules on several motions ahead of Lindsay Clancy’s second murder trial",
@@ -685,20 +699,6 @@
       "headline": "Patrick Clancy's attorneys due in court in wrongful death lawsuit",
       "url": "https://www.wcvb.com/article/patrick-clancys-attorneys-due-in-court-in-wrongful-death-lawsuit/74272346",
       "flag": null
-    },
-    {
-      "ts": "2026-10-28T12:43:08.000Z",
-      "outlet": "Boston 25 News",
-      "headline": "Patrick Clancy due in court as lawsuit against Lindsay Clancy’s medical providers continues",
-      "url": "https://www.boston25news.com/news/local/patrick-clancy-due-court-lawsuit-against-lindsay-clancys-medical-providers-continues/DPKRXBWCKVE2LIF4QSS52VPQGY/",
-      "flag": null
-    },
-    {
-      "ts": "2026-10-26T21:01:28.000Z",
-      "outlet": "Court TV",
-      "headline": "Mom who allegedly killed her 2-year-old son after becoming ‘invested’ in Lindsay Clancy case has full support of family: Attorney",
-      "url": "https://www.courttv.com/news/mom-who-allegedly-killed-her-2-year-old-son-after-becoming-invested-in-lindsay-clancy-case-has-full-support-of-family-attorney/",
-      "flag": null
     }
   ],
   "seen": [
@@ -1147,6 +1147,8 @@
     "1t63d3e",
     "10lyjdz",
     "1q6dryl",
-    "3gq55x"
+    "3gq55x",
+    "1azfv8s",
+    "11w2a1q"
   ]
 }

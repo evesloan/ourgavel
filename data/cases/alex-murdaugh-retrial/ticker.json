@@ -1,6 +1,13 @@
 {
   "items": [
     {
+      "ts": "2026-12-30T13:14:00.000Z",
+      "outlet": "FITSNews",
+      "headline": "Murdaugh Retrial: Attorney General Releases ‘Sizzle Reel’ Records",
+      "url": "https://www.fitsnews.com/2026/12/30/murdaugh-sizzle-reel-records-released/",
+      "flag": null
+    },
+    {
       "ts": "2026-12-28T03:35:07.000Z",
       "outlet": "via MSN",
       "headline": "Curtis Smith, an alleged accomplice of Alex Murdaugh's $10 million insurance scheme, dies at 66 ahead of murder retrial",
@@ -692,17 +699,9 @@
       "headline": "Murdaugh Retrial: Judge Takes Indictment Challenge Under Advisement",
       "url": "https://www.fitsnews.com/2026/11/14/murdaugh-judge-indictment-challenge/",
       "flag": "verdict-watch"
-    },
-    {
-      "ts": "2026-11-14T15:23:27.000Z",
-      "outlet": "FITSNews",
-      "headline": "Week in Review &#8211; ‘Sizzle Reel’ Drama and Alex Murdaugh’s Imperiled Indictments",
-      "url": "https://www.fitsnews.com/2026/11/14/week-in-review-sizzle-reel-drama-and-alex-murdaughs-imperiled-indictments/",
-      "flag": "verdict-watch"
     }
   ],
   "seen": [
-    "1g9ygbl",
     "1p7l81q",
     "1gb21el",
     "7yj7ih",
@@ -1301,6 +1300,7 @@
     "165gvjo",
     "1wocp56",
     "1gg9f02",
-    "1ggkbq9"
+    "1ggkbq9",
+    "tnile9"
   ]
 }

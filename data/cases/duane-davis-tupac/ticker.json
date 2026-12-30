@@ -1,6 +1,34 @@
 {
   "items": [
     {
+      "ts": "2026-12-30T00:44:08.000Z",
+      "outlet": "Las Vegas Review-Journal",
+      "headline": "Coroner determines cause of death for attorney in Tupac murder trial",
+      "url": "https://www.reviewjournal.com/crime/courts/coroner-determines-cause-of-death-for-attorney-in-tupac-murder-trial-3932769/",
+      "flag": null
+    },
+    {
+      "ts": "2026-12-30T00:31:06.000Z",
+      "outlet": "FOX5 Las Vegas",
+      "headline": "Coroner reveals cause of death for Keffe D defense attorney",
+      "url": "https://www.fox5vegas.com/2026/12/30/coroner-reveals-cause-death-keffe-d-defense-attorney/",
+      "flag": null
+    },
+    {
+      "ts": "2026-12-30T00:30:38.000Z",
+      "outlet": "News 3 Las Vegas",
+      "headline": "Michael Sanft, attorney in Keffe D case, dies of natural causes, coroner rules",
+      "url": "https://news3lv.com/news/local/michael-sanft-attorney-in-keffe-d-case-dies-of-natural-causes-coroner-rules",
+      "flag": null
+    },
+    {
+      "ts": "2026-12-30T00:29:24.000Z",
+      "outlet": "KTNV Las Vegas",
+      "headline": "Cause of death revealed for Michael Sanft, Las Vegas attorney who represented 'Keefe D'",
+      "url": "https://www.ktnv.com/news/cause-of-death-revealed-for-michael-sanft-las-vegas-attorney-who-represented-keefe-d",
+      "flag": null
+    },
+    {
       "ts": "2026-12-24T17:03:51.000Z",
       "outlet": "News 3 Las Vegas",
       "headline": "New lawyer appointed to represent Duane Davis after attorney's death",
@@ -671,34 +699,6 @@
       "headline": "How a memoir helped bring Tupac Shakur’s alleged killer to trial",
       "url": "https://www.8newsnow.com/news/tupac-murder-trial/how-a-memoir-helped-bring-tupac-shakurs-alleged-killer-to-trial/",
       "flag": null
-    },
-    {
-      "ts": "2026-08-11T00:45:57.000Z",
-      "outlet": "8 News Now",
-      "headline": "Jury selection begins for Duane 'Keffe D' Davis accused in murder of Tupac Shakur",
-      "url": "https://www.8newsnow.com/news/tupac-murder-trial/jury-selection-begins-for-duane-keffe-d-davis-accused-in-murder-of-tupac-shakur/",
-      "flag": null
-    },
-    {
-      "ts": "2026-08-10T16:18:13.000Z",
-      "outlet": "8 News Now",
-      "headline": "Timeline: The murder of Tupac Shakur and Duane 'Keffe D' Davis' court hearings",
-      "url": "https://www.8newsnow.com/news/tupac-murder-trial/timeline-the-murder-of-tupac-shakur-and-duane-keffe-d-davis-court-hearings/",
-      "flag": null
-    },
-    {
-      "ts": "2026-08-05T18:57:45.000Z",
-      "outlet": "8 News Now",
-      "headline": "Tupac Shakur was killed in Las Vegas in 1996. Here's who was there that night",
-      "url": "https://www.8newsnow.com/news/tupac-murder-trial/tupac-shakur-was-killed-in-las-vegas-in-1996-heres-who-was-there-that-night/",
-      "flag": null
-    },
-    {
-      "ts": "2026-08-05T00:29:02.000Z",
-      "outlet": "8 News Now",
-      "headline": "Lottery system seating set for Tupac murder trial public attendance",
-      "url": "https://www.8newsnow.com/news/tupac-murder-trial/lottery-system-set-for-tupac-murder-trial-public-attendance-seating/",
-      "flag": null
     }
   ],
   "seen": [
@@ -828,6 +828,10 @@
     "1mvjh86",
     "19d4jkm",
     "qlyjog",
-    "10d40zi"
+    "10d40zi",
+    "13av6ge",
+    "1ti7p0f",
+    "pk0h2v",
+    "7scsxr"
   ]
 }

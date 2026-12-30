@@ -232,6 +232,13 @@
       "flag": "verdict-watch"
     },
     {
+      "ts": "2026-09-11T17:48:00.000Z",
+      "outlet": "hindustantimes.com",
+      "headline": "Lil Durk trial: How is King Von’s death linked to Quando Rondo plot? Case revisited amid not guilty verdict",
+      "url": "https://www.hindustantimes.com/world-news/us-news/lil-durk-trial-how-is-king-von-s-death-linked-to-quando-rondo-plot-case-revisited-amid-not-guilty-verdict-101789173559736.html",
+      "flag": "verdict-watch"
+    },
+    {
       "ts": "2026-09-11T17:01:00.000Z",
       "outlet": "hindustantimes.com",
       "headline": "Lil Durk trial: What happens after big Friday verdict? Outcomes of guilty and not guilty scenarios explained",
@@ -692,13 +699,6 @@
       "headline": "Lil Durk Trial: OTF Vonni Recounts His First Attempted Hit on Quando Rondo in Georgia",
       "url": "https://www.complex.com/music/a/alex-ocho/lil-durk-trial-otf-vonnie",
       "flag": null
-    },
-    {
-      "ts": "2026-09-01T16:02:18.000Z",
-      "outlet": "AllHipHop",
-      "headline": "Lil Durk Trial: Two Cooperators Link Rapper To Quando Rondo Plot",
-      "url": "https://allhiphop.com/news/lil-durk-trial-two-cooperators-link-rapper-to-quando-rondo-plot/",
-      "flag": null
     }
   ],
   "seen": [
@@ -941,6 +941,7 @@
     "1gg39zl",
     "k314x0",
     "1523ey7",
-    "1gb05d4"
+    "1gb05d4",
+    "t1ycrg"
   ]
 }

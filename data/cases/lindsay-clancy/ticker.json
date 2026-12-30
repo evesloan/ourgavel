@@ -1,10 +1,38 @@
 {
   "items": [
     {
+      "ts": "2026-12-30T17:45:36.000Z",
+      "outlet": "Boston 25 News",
+      "headline": "Judge rules on several motions ahead of Lindsay Clancy’s second murder trial",
+      "url": "https://www.boston25news.com/news/local/judge-rules-several-motions-ahead-lindsay-clancys-second-murder-trial/IYHXRQC4PFA6ZL5Q5UZEPNLFHE/",
+      "flag": null
+    },
+    {
+      "ts": "2026-12-30T12:36:58.000Z",
+      "outlet": "NBC10 Boston",
+      "headline": "FULL RECAP: Judge issues key rulings ahead of Lindsay Clancy's murder retrial",
+      "url": "https://www.nbcboston.com/news/local/lindsay-clancy-hearing-today-judge-issues-key-rulings-ahead-of-second-trial/4070186/",
+      "flag": null
+    },
+    {
+      "ts": "2026-12-30T11:38:40.000Z",
+      "outlet": "Boston 25 News",
+      "headline": "Lindsay Clancy back in court as attorneys battle over evidence, media coverage ahead of retrial",
+      "url": "https://www.boston25news.com/news/local/lindsay-clancy-back-court-attorneys-battle-over-evidence-media-coverage-ahead-retrial/FYJJWTRCVRAR3F5772QHYYZBXE/",
+      "flag": null
+    },
+    {
       "ts": "2026-12-30T10:38:00.000Z",
       "outlet": "WCVB",
       "headline": "Lindsay Clancy's defense seeks phone records, police documents ahead of retrial",
       "url": "https://www.wcvb.com/article/lindsay-clancy-plymouth-hearing-retrial-motions/74816121",
+      "flag": null
+    },
+    {
+      "ts": "2026-12-30T07:50:37.000Z",
+      "outlet": "NBC10 Boston",
+      "headline": "Tensions flare as judge issues key rulings in Lindsay Clancy case",
+      "url": "https://www.nbcboston.com/news/local/lindsay-clancy-hearing-today-live-stream-live-updates/4070094/",
       "flag": null
     },
     {
@@ -671,34 +699,6 @@
       "headline": "Mom who allegedly killed her 2-year-old son after becoming ‘invested’ in Lindsay Clancy case has full support of family: Attorney",
       "url": "https://www.courttv.com/news/mom-who-allegedly-killed-her-2-year-old-son-after-becoming-invested-in-lindsay-clancy-case-has-full-support-of-family-attorney/",
       "flag": null
-    },
-    {
-      "ts": "2026-10-25T03:38:27.000Z",
-      "outlet": "Boston 25 News",
-      "headline": "Plymouth man arrested on drug distribution charges in Duxbury",
-      "url": "https://www.boston25news.com/news/local/plymouth-man-arrested-drug-distribution-charges-duxbury/YIZDFSZXTBA5FG3UQWCXDXSA3Y/",
-      "flag": null
-    },
-    {
-      "ts": "2026-10-22T14:22:21.000Z",
-      "outlet": "Boston.com",
-      "headline": "Lindsay Clancy judge denies defense bid for evidentiary hearing on holdout juror",
-      "url": "https://www.boston.com/news/crime/2026/10/22/lindsay-clancy-judge-denies-evidentiary-hearing-holdout-juror/",
-      "flag": null
-    },
-    {
-      "ts": "2026-10-22T07:55:33.000Z",
-      "outlet": "NBC10 Boston",
-      "headline": "Lindsay Clancy loses request about holdout juror in decision citing Karen Read case",
-      "url": "https://www.nbcboston.com/news/local/lindsay-clancy-juror-evidence-hearing-decision-karen-read/4035211/",
-      "flag": null
-    },
-    {
-      "ts": "2026-10-21T21:29:12.000Z",
-      "outlet": "Court TV",
-      "headline": "Judge refuses to hold evidentiary hearing into issues with holdout juror in Lindsay Clancy’s trial",
-      "url": "https://www.courttv.com/news/judge-refuses-to-hold-evidentiary-hearing-into-issues-with-holdout-juror-in-lindsay-clancys-trial/",
-      "flag": null
     }
   ],
   "seen": [
@@ -1143,6 +1143,10 @@
     "1i8a3t5",
     "ttuavq",
     "kgtq4v",
-    "j76o8p"
+    "j76o8p",
+    "1t63d3e",
+    "10lyjdz",
+    "1q6dryl",
+    "3gq55x"
   ]
 }

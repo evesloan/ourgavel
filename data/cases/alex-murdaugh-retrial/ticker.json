@@ -1,6 +1,20 @@
 {
   "items": [
     {
+      "ts": "2027-01-01T02:31:00.000Z",
+      "outlet": "via Yahoo News",
+      "headline": "After leak, AG staffers bail on discussing proposed Murdaugh retrial documentary",
+      "url": "https://www.yahoo.com/news/us/articles/leak-ag-staffers-bail-discussing-103000189.html",
+      "flag": null
+    },
+    {
+      "ts": "2027-01-01T02:15:00.000Z",
+      "outlet": "Court TV",
+      "headline": "Court TV’s most anticipated trials of 2027: Lindsay Clancy, Alex Murdaugh, d4vd and more",
+      "url": "https://www.courttv.com/news/court-tvs-most-anticipated-trials-of-2027-lindsay-clancy-alex-murdaugh-d4vd-and-more/",
+      "flag": null
+    },
+    {
       "ts": "2026-12-30T13:14:00.000Z",
       "outlet": "FITSNews",
       "headline": "Murdaugh Retrial: Attorney General Releases ‘Sizzle Reel’ Records",
@@ -685,25 +699,9 @@
       "headline": "Murdaugh investigator could be problem witness at retrial: Attorney",
       "url": "https://www.newsnationnow.com/crime/murdaugh-murder-trial/alex-murdaugh-david-owen-dna-evidence/",
       "flag": null
-    },
-    {
-      "ts": "2026-11-15T22:18:18.000Z",
-      "outlet": "FITSNews",
-      "headline": "Murdaugh Retrial: Prosecution’s ‘Sizzle Reel’ Scandal Snowballs",
-      "url": "https://www.fitsnews.com/2026/11/15/murdaugh-retrial-prosecutions-sizzle-reel-scandal-snowballs/",
-      "flag": null
-    },
-    {
-      "ts": "2026-11-14T22:03:34.000Z",
-      "outlet": "FITSNews",
-      "headline": "Murdaugh Retrial: Judge Takes Indictment Challenge Under Advisement",
-      "url": "https://www.fitsnews.com/2026/11/14/murdaugh-judge-indictment-challenge/",
-      "flag": "verdict-watch"
     }
   ],
   "seen": [
-    "1gb21el",
-    "7yj7ih",
     "1kx690s",
     "1izhq2c",
     "1g9zyu3",
@@ -1301,6 +1299,8 @@
     "1gg9f02",
     "1ggkbq9",
     "tnile9",
-    "8o7sxm"
+    "8o7sxm",
+    "16upjgs",
+    "11caec1"
   ]
 }

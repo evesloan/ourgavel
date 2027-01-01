@@ -1,6 +1,13 @@
 {
   "items": [
     {
+      "ts": "2027-01-01T15:15:55.000Z",
+      "outlet": "Court TV",
+      "headline": "Court TV’s most anticipated trials of 2027: Lindsay Clancy, Alex Murdaugh, d4vd and more",
+      "url": "https://www.courttv.com/news/court-tvs-most-anticipated-trials-of-2027-lindsay-clancy-alex-murdaugh-d4vd-and-more/",
+      "flag": null
+    },
+    {
       "ts": "2026-12-30T22:10:25.000Z",
       "outlet": "Court TV",
       "headline": "Mom ‘very invested’ in Lindsay Clancy trial seeks bond release, saying jail left her ‘depressed and flat in affect’ after son’s death",
@@ -692,13 +699,6 @@
       "headline": "‘A disaster waiting to happen’: Patrick Clancy’s wrongful death lawsuit faces motion to dismiss",
       "url": "https://www.boston.com/news/local-news/2026/10/28/patrick-clancy-wrongful-death-lawsuit-motion-to-dismiss/",
       "flag": null
-    },
-    {
-      "ts": "2026-10-28T15:07:00.000Z",
-      "outlet": "WCVB",
-      "headline": "Patrick Clancy's attorneys due in court in wrongful death lawsuit",
-      "url": "https://www.wcvb.com/article/patrick-clancys-attorneys-due-in-court-in-wrongful-death-lawsuit/74272346",
-      "flag": null
     }
   ],
   "seen": [
@@ -1149,6 +1149,7 @@
     "1q6dryl",
     "3gq55x",
     "1azfv8s",
-    "11w2a1q"
+    "11w2a1q",
+    "11caec1"
   ]
 }

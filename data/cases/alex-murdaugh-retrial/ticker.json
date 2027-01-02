@@ -2,6 +2,13 @@
   "items": [
     {
       "ts": "2027-01-01T02:31:00.000Z",
+      "outlet": "via MSN",
+      "headline": "After leak, AG staffers bail on discussing proposed Murdaugh retrial documentary",
+      "url": "https://www.msn.com/en-us/news/other/after-leak-ag-staffers-bail-on-discussing-proposed-murdaugh-retrial-documentary/ar-AA2kJvzh",
+      "flag": null
+    },
+    {
+      "ts": "2027-01-01T02:31:00.000Z",
       "outlet": "via Yahoo News",
       "headline": "After leak, AG staffers bail on discussing proposed Murdaugh retrial documentary",
       "url": "https://www.yahoo.com/news/us/articles/leak-ag-staffers-bail-discussing-103000189.html",
@@ -692,17 +699,9 @@
       "headline": "Alex Murdaugh claims investigator lied about evidence in wife and son’s murders, wants indictment dropped",
       "url": "https://www.msn.com/en-us/news/other/alex-murdaugh-claims-investigator-lied-about-evidence-in-wife-and-son-s-murders-wants-indictment-dropped/ar-AA2hyHLk",
       "flag": "verdict-watch"
-    },
-    {
-      "ts": "2026-11-16T02:21:00.000Z",
-      "outlet": "newsnationnow.com",
-      "headline": "Murdaugh investigator could be problem witness at retrial: Attorney",
-      "url": "https://www.newsnationnow.com/crime/murdaugh-murder-trial/alex-murdaugh-david-owen-dna-evidence/",
-      "flag": null
     }
   ],
   "seen": [
-    "1kx690s",
     "1izhq2c",
     "1g9zyu3",
     "1gavcn7",
@@ -1301,6 +1300,7 @@
     "tnile9",
     "8o7sxm",
     "16upjgs",
-    "11caec1"
+    "11caec1",
+    "1ggdwvv"
   ]
 }
